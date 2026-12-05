@@ -1,4 +1,4 @@
-Koşu: `20261205-184620-agent-video-real-u2`, durum: `complete`, süre: 167.5 dk
+Koşu: `20261205-184615-agent-video-real-u1`, durum: `timeout`, süre: 240.9 dk
 
 # Son koşu
 
