@@ -1,0 +1,47 @@
+gerçek klipler: eğitim 32810, bekletilen 100
+gerçek klipler: {'mean_change': 0.045057278126478195, 'flicker': 1.5403856039047241}
+adım 500 kayıp 0.2604 dk 4.6
+adım 1000 kayıp 0.1677 dk 9.0
+adım 1500 kayıp 0.1620 dk 13.4
+adım 2000 kayıp 0.2155 dk 17.9
+adım 2500 kayıp 0.2115 dk 22.3
+adım 3000 kayıp 0.1854 dk 26.7
+adım 3500 kayıp 0.1547 dk 31.3
+adım 4000 kayıp 0.1146 dk 36.3
+/kaggle/working/job/experiments/video_toy.py:194: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  r.update(step=step, train_minutes=trained / 60, loss=float(loss), image_phase=bool(img_phase))
+DEĞERLENDİRME {'mean_change': 0.11466857045888901, 'flicker': 1.2215629816055298, 'step': 4117, 'train_minutes': 37.50831125974655, 'loss': 0.1106438860297203, 'image_phase': False}
+adım 4500 kayıp 0.1292 dk 41.4
+adım 5000 kayıp 0.1438 dk 46.4
+adım 5500 kayıp 0.1107 dk 51.4
+adım 6000 kayıp 0.1127 dk 56.4
+adım 6500 kayıp 0.0983 dk 61.5
+adım 7000 kayıp 0.0680 dk 66.5
+adım 7500 kayıp 0.1387 dk 71.5
+DEĞERLENDİRME {'mean_change': 0.0923115462064743, 'flicker': 1.3724780082702637, 'step': 7848, 'train_minutes': 75.00693809191385, 'loss': 0.09758588671684265, 'image_phase': False}
+adım 8000 kayıp 0.0910 dk 76.5
+adım 8500 kayıp 0.1269 dk 81.6
+adım 9000 kayıp 0.1656 dk 86.6
+adım 9500 kayıp 0.0837 dk 91.6
+adım 10000 kayıp 0.0712 dk 96.6
+adım 10500 kayıp 0.1170 dk 101.6
+adım 11000 kayıp 0.1276 dk 106.6
+adım 11500 kayıp 0.1142 dk 111.7
+DEĞERLENDİRME {'mean_change': 0.09325815737247467, 'flicker': 1.4226888418197632, 'step': 11584, 'train_minutes': 112.50782391230265, 'loss': 0.19063234329223633, 'image_phase': False}
+adım 12000 kayıp 0.1396 dk 116.7
+adım 12500 kayıp 0.1240 dk 121.7
+adım 13000 kayıp 0.0980 dk 126.7
+adım 13500 kayıp 0.0797 dk 131.7
+adım 14000 kayıp 0.3067 dk 136.7
+adım 14500 kayıp 0.0982 dk 141.8
+adım 15000 kayıp 0.1987 dk 146.8
+DEĞERLENDİRME {'mean_change': 0.09517543017864227, 'flicker': 1.4433529376983643, 'step': 15321, 'train_minutes': 150.0069838086764, 'loss': 0.10457378625869751, 'image_phase': False}
+{
+ "mean_change": 0.09517543017864227,
+ "flicker": 1.4433529376983643,
+ "step": 15321,
+ "train_minutes": 150.0069838086764,
+ "loss": 0.10457378625869751,
+ "image_phase": false
+}
