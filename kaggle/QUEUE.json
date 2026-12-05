@@ -343,7 +343,7 @@
   },
   {
    "request": "RUN_VIDEO_REAL_U2.json",
-   "status": "running",
+   "status": "done",
    "after": [
     "RUN_UFO_B.json",
     "RUN_UFO_C.json"
