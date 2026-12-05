@@ -334,12 +334,13 @@
   },
   {
    "request": "RUN_VIDEO_REAL_U1.json",
-   "status": "running",
+   "status": "failed",
    "after": [
     "RUN_UFO_B.json",
     "RUN_UFO_C.json"
    ],
-   "account": 2
+   "account": 2,
+   "note": "timeout"
   },
   {
    "request": "RUN_VIDEO_REAL_U2.json",
