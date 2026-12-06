@@ -1,3 +1,8 @@
-Koşu: `20261206-180842-agent-gpu-smoke`, durum: `complete`, süre: 39.4 dk
+Koşu: `20261206-185939-agent-video-ae-w`, durum: `complete`, süre: 47.4 dk
 
-Bu koşuda metrics.json yok (hata ya da erken durma).
+# Son koşu
+
+| koşu | kol | FD (R9) | FD (cetvel) | sınıf doğr. (cetvel) | keskinlik |
+|---|---|---|---|---|---|
+
+FD düşük = daha iyi. Rakamlar metrics.json dosyalarından olduğu gibi alınmıştır.

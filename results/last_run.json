@@ -1,10 +1,10 @@
 {
-  "run_id": "20261206-180842-agent-gpu-smoke",
-  "kernel": "agent-gpu-smoke",
-  "script": "experiments/run_batch.py",
+  "run_id": "20261206-185939-agent-video-ae-w",
+  "kernel": "agent-video-ae-w",
+  "script": "experiments/video_ae.py",
   "gpu": true,
   "status": "complete",
-  "output_dir": "results/20261206-180842-agent-gpu-smoke",
+  "output_dir": "results/20261206-185939-agent-video-ae-w",
   "note": "",
-  "duration_min": 39.4
+  "duration_min": 47.4
 }
