@@ -1,10 +1,10 @@
 {
-  "run_id": "20261206-185939-agent-video-ae-w",
-  "kernel": "agent-video-ae-w",
-  "script": "experiments/video_ae.py",
+  "run_id": "20261206-194814-agent-video-latent-w",
+  "kernel": "agent-video-latent-w",
+  "script": "experiments/video_latent.py",
   "gpu": true,
-  "status": "complete",
-  "output_dir": "results/20261206-185939-agent-video-ae-w",
-  "note": "",
-  "duration_min": 47.4
+  "status": "timeout",
+  "output_dir": "results/20261206-194814-agent-video-latent-w",
+  "note": "210 dk üst sınır doldu; Kaggle'da kernel hâlâ çalışıyor olabilir",
+  "duration_min": 210.4
 }
