@@ -1,0 +1,38 @@
+{
+ "script": "experiments/video_ae.py",
+ "args": [
+  "--out",
+  "/kaggle/working/results/video_ae_v",
+  "--train-min",
+  "45",
+  "--evals",
+  "3"
+ ],
+ "gpu": true,
+ "internet": false,
+ "timeout_minutes": 110,
+ "extra_files": [
+  "experiments/video_toy.py",
+  "src/diffusion/__init__.py",
+  "src/diffusion/fewstep.py",
+  "src/diffusion/flow.py",
+  "src/diffusion/memory.py",
+  "src/diffusion/model.py",
+  "src/diffusion/quant.py",
+  "src/diffusion/train_utils.py",
+  "src/understand/__init__.py",
+  "src/understand/common.py",
+  "src/understand/features_math.py",
+  "src/understand/patch_dict.py",
+  "src/understand/probe.py",
+  "src/video/__init__.py",
+  "src/video/ae.py",
+  "src/video/model.py",
+  "src/video/synth.py"
+ ],
+ "slug": "agent-video-ae-v",
+ "note": "AE, UFO_D verisi (hesap 4)",
+ "inputs": [
+  "agent-ufo-d"
+ ]
+}
