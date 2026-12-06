@@ -345,11 +345,12 @@
   },
   {
    "request": "RUN_VIDEO_AE_U.json",
-   "status": "pending",
+   "status": "running",
    "after": [
     "RUN_UFO_B.json",
     "RUN_UFO_C.json"
-   ]
+   ],
+   "account": 2
   },
   {
    "request": "RUN_VIDEO_LATENT_U.json",
