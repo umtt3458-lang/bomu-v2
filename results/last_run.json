@@ -1,10 +1,10 @@
 {
-  "run_id": "20261206-112031-agent-ufo-d",
-  "kernel": "agent-ufo-d",
-  "script": "experiments/videoufo_probe.py",
-  "gpu": false,
-  "status": "complete",
-  "output_dir": "results/20261206-112031-agent-ufo-d",
-  "note": " | 50MB üstü silindi: ufo_5485.npy, ufo_5485.npy, ufo_5485.npy, ufo_5485.npy, ufo_5485.npy, ufo_5485.n",
-  "duration_min": 15.8
+  "run_id": "20261206-113724-agent-video-ae-v",
+  "kernel": "agent-video-ae-v",
+  "script": "experiments/video_ae.py",
+  "gpu": true,
+  "status": "timeout",
+  "output_dir": "results/20261206-113724-agent-video-ae-v",
+  "note": "110 dk üst sınır doldu; Kaggle'da kernel hâlâ çalışıyor olabilir",
+  "duration_min": 110.7
 }
