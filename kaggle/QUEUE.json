@@ -369,17 +369,24 @@
    "note": "timeout"
   },
   {
-   "request": "RUN_VIDEO_LATENT_V.json",
+   "request": "RUN_GPU_SMOKE.json",
+   "status": "done",
+   "account": 4
+  },
+  {
+   "request": "RUN_VIDEO_AE_W.json",
    "status": "pending",
    "after": [
-    "RUN_VIDEO_AE_V.json",
     "RUN_UFO_D.json"
    ]
   },
   {
-   "request": "RUN_GPU_SMOKE.json",
-   "status": "done",
-   "account": 4
+   "request": "RUN_VIDEO_LATENT_W.json",
+   "status": "pending",
+   "after": [
+    "RUN_VIDEO_AE_W.json",
+    "RUN_UFO_D.json"
+   ]
   }
  ],
  "accounts": [
