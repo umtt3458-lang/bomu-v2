@@ -375,6 +375,10 @@
     "RUN_VIDEO_AE_V.json",
     "RUN_UFO_D.json"
    ]
+  },
+  {
+   "request": "RUN_GPU_SMOKE.json",
+   "status": "pending"
   }
  ],
  "accounts": [
