@@ -267,8 +267,9 @@
   },
   {
    "request": "RUN_BL_BL026.json",
-   "status": "running",
-   "account": 4
+   "status": "failed",
+   "account": 4,
+   "note": "kaggle-de yok"
   },
   {
    "request": "RUN_BL_BL027.json",
