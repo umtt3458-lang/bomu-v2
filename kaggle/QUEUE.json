@@ -360,11 +360,12 @@
   },
   {
    "request": "RUN_VIDEO_AE_V.json",
-   "status": "running",
+   "status": "failed",
    "after": [
     "RUN_UFO_D.json"
    ],
-   "account": 4
+   "account": 4,
+   "note": "timeout"
   },
   {
    "request": "RUN_VIDEO_LATENT_V.json",
