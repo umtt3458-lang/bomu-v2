@@ -378,7 +378,8 @@
   },
   {
    "request": "RUN_GPU_SMOKE.json",
-   "status": "pending"
+   "status": "running",
+   "account": 4
   }
  ],
  "accounts": [
