@@ -1,0 +1,30 @@
+{
+ "plugin": "pd_soft_pyramid",
+ "params": {},
+ "tag": "smoke_pd_soft_pyramid",
+ "device": "Tesla T4",
+ "n_train": 2000,
+ "n_val": 500,
+ "n_test": 1000,
+ "seed": 0,
+ "synthetic": false,
+ "dim": 10000,
+ "best_lam": 10000.0,
+ "val_acc": 0.64,
+ "test_acc": 0.618,
+ "val_acc_by_lam": {
+  "0.01": 0.464,
+  "0.1": 0.464,
+  "1.0": 0.464,
+  "10.0": 0.478,
+  "100.0": 0.532,
+  "1000.0": 0.61,
+  "10000.0": 0.64
+ },
+ "times": {
+  "fit_s": 4.745049476623535,
+  "transform_s": 0.569138765335083,
+  "ms_per_img": 0.1626110758100237,
+  "probe_s": 22.175498723983765
+ }
+}

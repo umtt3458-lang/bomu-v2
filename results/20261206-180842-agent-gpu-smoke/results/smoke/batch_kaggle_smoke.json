@@ -1,0 +1,50 @@
+[
+ {
+  "tag": "smoke_pd_soft_flip",
+  "plugin": "pd_soft_flip",
+  "ok": true,
+  "seconds": 2122.5
+ },
+ {
+  "tag": "smoke_pd_soft_pyramid",
+  "plugin": "pd_soft_pyramid",
+  "ok": true,
+  "seconds": 29.2
+ },
+ {
+  "tag": "smoke_pd_flip_pyramid",
+  "plugin": "pd_flip_pyramid",
+  "ok": true,
+  "seconds": 29.9
+ },
+ {
+  "tag": "smoke_pd_ensemble",
+  "plugin": "pd_ensemble",
+  "ok": true,
+  "seconds": 38.8
+ },
+ {
+  "tag": "smoke_pd_flip_augfit",
+  "plugin": "pd_flip_augfit",
+  "ok": true,
+  "seconds": 24.3
+ },
+ {
+  "tag": "smoke_pd_flip_color",
+  "plugin": "pd_flip_color",
+  "ok": true,
+  "seconds": 32.9
+ },
+ {
+  "tag": "smoke_c_pd_dct_patch_dict",
+  "plugin": "c_pd_dct_patch_dict",
+  "ok": true,
+  "seconds": 7.6
+ },
+ {
+  "tag": "smoke_c_pd_multi_dilation",
+  "plugin": "c_pd_multi_dilation",
+  "ok": true,
+  "seconds": 8.4
+ }
+]

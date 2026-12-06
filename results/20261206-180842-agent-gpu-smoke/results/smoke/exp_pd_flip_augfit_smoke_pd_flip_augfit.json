@@ -1,0 +1,30 @@
+{
+ "plugin": "pd_flip_augfit",
+ "params": {},
+ "tag": "smoke_pd_flip_augfit",
+ "device": "Tesla T4",
+ "n_train": 2000,
+ "n_val": 500,
+ "n_test": 1000,
+ "seed": 0,
+ "synthetic": false,
+ "dim": 8000,
+ "best_lam": 100.0,
+ "val_acc": 0.682,
+ "test_acc": 0.65,
+ "val_acc_by_lam": {
+  "0.01": 0.57,
+  "0.1": 0.572,
+  "1.0": 0.582,
+  "10.0": 0.628,
+  "100.0": 0.682,
+  "1000.0": 0.652,
+  "10000.0": 0.598
+ },
+ "times": {
+  "fit_s": 6.866520404815674,
+  "transform_s": 2.4208736419677734,
+  "ms_per_img": 0.6916781834193638,
+  "probe_s": 13.303200483322144
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "plugin": "c_pd_multi_dilation",
+ "params": {},
+ "tag": "smoke_c_pd_multi_dilation",
+ "device": "Tesla T4",
+ "n_train": 2000,
+ "n_val": 500,
+ "n_test": 1000,
+ "seed": 0,
+ "synthetic": false,
+ "dim": 3600,
+ "best_lam": 10.0,
+ "val_acc": 0.526,
+ "test_acc": 0.541,
+ "val_acc_by_lam": {
+  "0.01": 0.344,
+  "0.1": 0.398,
+  "1.0": 0.498,
+  "10.0": 0.526,
+  "100.0": 0.518,
+  "1000.0": 0.506,
+  "10000.0": 0.458
+ },
+ "times": {
+  "fit_s": 0.9436559677124023,
+  "transform_s": 4.078080415725708,
+  "ms_per_img": 1.165165833064488,
+  "probe_s": 1.744762659072876
+ }
+}

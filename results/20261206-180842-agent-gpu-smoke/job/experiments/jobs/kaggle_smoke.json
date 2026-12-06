@@ -1,0 +1,66 @@
+[
+ {
+  "plugin": "pd_soft_flip",
+  "params": {},
+  "tag": "smoke_pd_soft_flip",
+  "n_train": 2000,
+  "n_val": 500,
+  "n_test": 1000
+ },
+ {
+  "plugin": "pd_soft_pyramid",
+  "params": {},
+  "tag": "smoke_pd_soft_pyramid",
+  "n_train": 2000,
+  "n_val": 500,
+  "n_test": 1000
+ },
+ {
+  "plugin": "pd_flip_pyramid",
+  "params": {},
+  "tag": "smoke_pd_flip_pyramid",
+  "n_train": 2000,
+  "n_val": 500,
+  "n_test": 1000
+ },
+ {
+  "plugin": "pd_ensemble",
+  "params": {},
+  "tag": "smoke_pd_ensemble",
+  "n_train": 2000,
+  "n_val": 500,
+  "n_test": 1000
+ },
+ {
+  "plugin": "pd_flip_augfit",
+  "params": {},
+  "tag": "smoke_pd_flip_augfit",
+  "n_train": 2000,
+  "n_val": 500,
+  "n_test": 1000
+ },
+ {
+  "plugin": "pd_flip_color",
+  "params": {},
+  "tag": "smoke_pd_flip_color",
+  "n_train": 2000,
+  "n_val": 500,
+  "n_test": 1000
+ },
+ {
+  "plugin": "c_pd_dct_patch_dict",
+  "params": {},
+  "tag": "smoke_c_pd_dct_patch_dict",
+  "n_train": 2000,
+  "n_val": 500,
+  "n_test": 1000
+ },
+ {
+  "plugin": "c_pd_multi_dilation",
+  "params": {},
+  "tag": "smoke_c_pd_multi_dilation",
+  "n_train": 2000,
+  "n_val": 500,
+  "n_test": 1000
+ }
+]

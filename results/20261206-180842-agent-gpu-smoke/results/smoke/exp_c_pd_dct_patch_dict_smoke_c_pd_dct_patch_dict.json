@@ -1,0 +1,30 @@
+{
+ "plugin": "c_pd_dct_patch_dict",
+ "params": {},
+ "tag": "smoke_c_pd_dct_patch_dict",
+ "device": "Tesla T4",
+ "n_train": 2000,
+ "n_val": 500,
+ "n_test": 1000,
+ "seed": 0,
+ "synthetic": false,
+ "dim": 1500,
+ "best_lam": 100.0,
+ "val_acc": 0.468,
+ "test_acc": 0.443,
+ "val_acc_by_lam": {
+  "0.01": 0.356,
+  "0.1": 0.386,
+  "1.0": 0.434,
+  "10.0": 0.462,
+  "100.0": 0.468,
+  "1000.0": 0.462,
+  "10000.0": 0.418
+ },
+ "times": {
+  "fit_s": 3.9945268630981445,
+  "transform_s": 1.7582917213439941,
+  "ms_per_img": 0.5023690632411412,
+  "probe_s": 0.2506711483001709
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "plugin": "pd_soft_flip",
+ "params": {},
+ "tag": "smoke_pd_soft_flip",
+ "device": "Tesla T4",
+ "n_train": 2000,
+ "n_val": 500,
+ "n_test": 1000,
+ "seed": 0,
+ "synthetic": false,
+ "dim": 8000,
+ "best_lam": 100.0,
+ "val_acc": 0.666,
+ "test_acc": 0.646,
+ "val_acc_by_lam": {
+  "0.01": 0.528,
+  "0.1": 0.53,
+  "1.0": 0.546,
+  "10.0": 0.604,
+  "100.0": 0.666,
+  "1000.0": 0.64,
+  "10000.0": 0.594
+ },
+ "times": {
+  "fit_s": 7.072412490844727,
+  "transform_s": 2.5259830951690674,
+  "ms_per_img": 0.7217094557625907,
+  "probe_s": 12.61577844619751
+ }
+}
