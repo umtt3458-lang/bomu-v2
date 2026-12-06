@@ -1,0 +1,51 @@
+gerçek klipler: eğitim 32810, bekletilen 100
+gerçek klipler: {'mean_change': 0.045057278126478195, 'flicker': 1.5403856039047241}
+adım 500 kayıp 0.2819 dk 4.0
+adım 1000 kayıp 0.1775 dk 8.0
+adım 1500 kayıp 0.1658 dk 11.9
+adım 2000 kayıp 0.2236 dk 15.9
+adım 2500 kayıp 0.2182 dk 19.9
+adım 3000 kayıp 0.1934 dk 23.8
+adım 3500 kayıp 0.1457 dk 27.9
+adım 4000 kayıp 0.1363 dk 32.0
+adım 4500 kayıp 0.1387 dk 36.5
+/kaggle/working/job/experiments/video_toy.py:194: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  r.update(step=step, train_minutes=trained / 60, loss=float(loss), image_phase=bool(img_phase))
+DEĞERLENDİRME {'mean_change': 0.11485477536916733, 'flicker': 1.216812252998352, 'step': 4615, 'train_minutes': 37.50712302128474, 'loss': 0.13130247592926025, 'image_phase': False}
+adım 5000 kayıp 0.1511 dk 40.9
+adım 5500 kayıp 0.1280 dk 45.4
+adım 6000 kayıp 0.1087 dk 49.8
+adım 6500 kayıp 0.1003 dk 54.3
+adım 7000 kayıp 0.0738 dk 58.8
+adım 7500 kayıp 0.1451 dk 63.2
+adım 8000 kayıp 0.0951 dk 67.6
+adım 8500 kayıp 0.1256 dk 72.1
+DEĞERLENDİRME {'mean_change': 0.08740224689245224, 'flicker': 1.3814245462417603, 'step': 8825, 'train_minutes': 75.0007952451706, 'loss': 0.0930609256029129, 'image_phase': False}
+adım 9000 kayıp 0.1723 dk 76.6
+adım 9500 kayıp 0.0865 dk 81.0
+adım 10000 kayıp 0.0761 dk 85.5
+adım 10500 kayıp 0.1211 dk 89.9
+adım 11000 kayıp 0.1276 dk 94.4
+adım 11500 kayıp 0.1201 dk 98.8
+adım 12000 kayıp 0.1366 dk 103.2
+adım 12500 kayıp 0.1323 dk 107.7
+adım 13000 kayıp 0.1020 dk 112.1
+DEĞERLENDİRME {'mean_change': 0.09056223183870316, 'flicker': 1.416415810585022, 'step': 13040, 'train_minutes': 112.50405277013779, 'loss': 0.10893025994300842, 'image_phase': False}
+adım 13500 kayıp 0.0844 dk 116.6
+adım 14000 kayıp 0.3212 dk 121.0
+adım 14500 kayıp 0.1044 dk 125.5
+adım 15000 kayıp 0.2091 dk 130.0
+adım 15500 kayıp 0.0571 dk 134.4
+adım 16000 kayıp 0.0838 dk 138.8
+adım 16500 kayıp 0.0766 dk 143.3
+adım 17000 kayıp 0.0731 dk 147.8
+DEĞERLENDİRME {'mean_change': 0.09321475774049759, 'flicker': 1.4267524480819702, 'step': 17252, 'train_minutes': 150.00579841931662, 'loss': 0.07421013712882996, 'image_phase': False}
+{
+ "mean_change": 0.09321475774049759,
+ "flicker": 1.4267524480819702,
+ "step": 17252,
+ "train_minutes": 150.00579841931662,
+ "loss": 0.07421013712882996,
+ "image_phase": false
+}
