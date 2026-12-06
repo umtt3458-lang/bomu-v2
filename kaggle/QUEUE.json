@@ -304,14 +304,6 @@
    "note": "timeout"
   },
   {
-   "request": "RUN_VIDEO_LATENT.json",
-   "status": "pending",
-   "after": [
-    "RUN_VIDEO_AE.json",
-    "RUN_PEXELS_D1.json"
-   ]
-  },
-  {
    "request": "RUN_VIDEOUFO_PROBE.json",
    "status": "done",
    "account": 4
@@ -350,6 +342,23 @@
     "RUN_UFO_C.json"
    ],
    "account": 2
+  },
+  {
+   "request": "RUN_VIDEO_AE_U.json",
+   "status": "pending",
+   "after": [
+    "RUN_UFO_B.json",
+    "RUN_UFO_C.json"
+   ]
+  },
+  {
+   "request": "RUN_VIDEO_LATENT_U.json",
+   "status": "pending",
+   "after": [
+    "RUN_VIDEO_AE_U.json",
+    "RUN_UFO_B.json",
+    "RUN_UFO_C.json"
+   ]
   }
  ],
  "accounts": [
