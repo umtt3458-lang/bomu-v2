@@ -345,12 +345,13 @@
   },
   {
    "request": "RUN_VIDEO_AE_U.json",
-   "status": "running",
+   "status": "failed",
    "after": [
     "RUN_UFO_B.json",
     "RUN_UFO_C.json"
    ],
-   "account": 2
+   "account": 2,
+   "note": "timeout"
   },
   {
    "request": "RUN_VIDEO_LATENT_U.json",
