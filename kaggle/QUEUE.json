@@ -378,7 +378,7 @@
   },
   {
    "request": "RUN_GPU_SMOKE.json",
-   "status": "running",
+   "status": "done",
    "account": 4
   }
  ],
