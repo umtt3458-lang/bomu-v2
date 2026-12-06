@@ -383,12 +383,13 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_W.json",
-   "status": "running",
+   "status": "failed",
    "after": [
     "RUN_VIDEO_AE_W.json",
     "RUN_UFO_D.json"
    ],
-   "account": 4
+   "account": 4,
+   "note": "timeout"
   }
  ],
  "accounts": [
