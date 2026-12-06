@@ -1,0 +1,186 @@
+500 video, başarılı 500, 37.8 video/s, 31.3 MB/s
+1000 video, başarılı 1000, 43.7 video/s, 35.6 MB/s
+1500 video, başarılı 1500, 45.0 video/s, 38.6 MB/s
+2000 video, başarılı 2000, 46.4 video/s, 38.7 MB/s
+2500 video, başarılı 2500, 47.1 video/s, 38.0 MB/s
+3000 video, başarılı 3000, 47.4 video/s, 38.0 MB/s
+3500 video, başarılı 3500, 47.8 video/s, 38.6 MB/s
+4000 video, başarılı 4000, 47.8 video/s, 39.0 MB/s
+4500 video, başarılı 4500, 48.1 video/s, 39.0 MB/s
+5000 video, başarılı 5000, 48.4 video/s, 38.8 MB/s
+{
+ "tar": 11,
+ "csv_head": "ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\n---MaV1RQGE.0,digital,\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\n---MaV1RQGE.1,digital,\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l",
+ "http": 200,
+ "video": 5485,
+ "basarili": 5485,
+ "hatalar": {},
+ "saniye": 113.0,
+ "video_per_s": 48.56,
+ "MB": 4397.1,
+ "MB_per_s": 38.9,
+ "ilk_adlar": [
+  "VideoUFO/jb1bL8xTqAs.21.mp4",
+  "VideoUFO/jb1bL8xTqAs.4.mp4",
+  "VideoUFO/jbh-MQ6kwhE.3.mp4",
+  "VideoUFO/jbjBga9etpQ.22.mp4",
+  "VideoUFO/jcYtqt5V-Xc.0.mp4"
+ ],
+ "frames": 16,
+ "size": 64
+}
+500 video, başarılı 500, 42.6 video/s, 34.3 MB/s
+1000 video, başarılı 1000, 45.9 video/s, 36.3 MB/s
+1500 video, başarılı 1500, 47.7 video/s, 36.9 MB/s
+2000 video, başarılı 2000, 47.8 video/s, 37.1 MB/s
+2500 video, başarılı 2500, 47.8 video/s, 37.4 MB/s
+3000 video, başarılı 3000, 48.0 video/s, 38.1 MB/s
+3500 video, başarılı 3500, 48.0 video/s, 38.2 MB/s
+4000 video, başarılı 4000, 48.2 video/s, 38.4 MB/s
+4500 video, başarılı 4500, 48.2 video/s, 38.4 MB/s
+5000 video, başarılı 5000, 48.4 video/s, 38.8 MB/s
+{
+ "tar": 12,
+ "csv_head": "ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\n---MaV1RQGE.0,digital,\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\n---MaV1RQGE.1,digital,\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l",
+ "http": 200,
+ "video": 5485,
+ "basarili": 5485,
+ "hatalar": {},
+ "saniye": 112.7,
+ "video_per_s": 48.66,
+ "MB": 4413.8,
+ "MB_per_s": 39.2,
+ "ilk_adlar": [
+  "VideoUFO/YOXjtD7zWk8.4.mp4",
+  "VideoUFO/YOewjxF7pw0.3.mp4",
+  "VideoUFO/YOewjxF7pw0.4.mp4",
+  "VideoUFO/YPQ0HSNp9Ng.0.mp4",
+  "VideoUFO/YPv_KTJqFrY.1.mp4"
+ ],
+ "frames": 16,
+ "size": 64
+}
+500 video, başarılı 500, 43.3 video/s, 32.9 MB/s
+1000 video, başarılı 1000, 46.6 video/s, 35.4 MB/s
+1500 video, başarılı 1500, 47.1 video/s, 36.4 MB/s
+2000 video, başarılı 2000, 47.6 video/s, 36.4 MB/s
+2500 video, başarılı 2500, 48.2 video/s, 36.4 MB/s
+3000 video, başarılı 3000, 48.1 video/s, 36.9 MB/s
+3500 video, başarılı 3500, 48.5 video/s, 37.2 MB/s
+4000 video, başarılı 4000, 48.6 video/s, 37.7 MB/s
+4500 video, başarılı 4500, 48.4 video/s, 38.0 MB/s
+5000 video, başarılı 5000, 48.4 video/s, 38.1 MB/s
+{
+ "tar": 13,
+ "csv_head": "ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\n---MaV1RQGE.0,digital,\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\n---MaV1RQGE.1,digital,\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l",
+ "http": 200,
+ "video": 5485,
+ "basarili": 5485,
+ "hatalar": {},
+ "saniye": 112.8,
+ "video_per_s": 48.63,
+ "MB": 4388.0,
+ "MB_per_s": 38.9,
+ "ilk_adlar": [
+  "VideoUFO/GBUm8_s5ZAU.0.mp4",
+  "VideoUFO/GBZDY3jICLY.1.mp4",
+  "VideoUFO/GBfQ7jWoIJU.8.mp4",
+  "VideoUFO/GCDjgoz8Ofs.30.mp4",
+  "VideoUFO/GCbyyIAnr7Y.0.mp4"
+ ],
+ "frames": 16,
+ "size": 64
+}
+500 video, başarılı 500, 41.4 video/s, 32.0 MB/s
+1000 video, başarılı 1000, 44.8 video/s, 34.3 MB/s
+1500 video, başarılı 1500, 46.8 video/s, 36.5 MB/s
+2000 video, başarılı 2000, 47.2 video/s, 37.5 MB/s
+2500 video, başarılı 2500, 47.1 video/s, 37.3 MB/s
+3000 video, başarılı 3000, 47.4 video/s, 37.7 MB/s
+3500 video, başarılı 3500, 47.4 video/s, 38.0 MB/s
+4000 video, başarılı 4000, 47.5 video/s, 37.9 MB/s
+4500 video, başarılı 4500, 47.6 video/s, 38.2 MB/s
+5000 video, başarılı 5000, 47.7 video/s, 38.5 MB/s
+{
+ "tar": 14,
+ "csv_head": "ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\n---MaV1RQGE.0,digital,\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\n---MaV1RQGE.1,digital,\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l",
+ "http": 200,
+ "video": 5485,
+ "basarili": 5485,
+ "hatalar": {},
+ "saniye": 114.2,
+ "video_per_s": 48.01,
+ "MB": 4430.6,
+ "MB_per_s": 38.8,
+ "ilk_adlar": [
+  "VideoUFO/y5rIqOziUH8.0.mp4",
+  "VideoUFO/y62NH3fCWqk.0.mp4",
+  "VideoUFO/y6aWUVdDaNw.2.mp4",
+  "VideoUFO/y6aWUVdDaNw.4.mp4",
+  "VideoUFO/y6u_l3vFDtg.1.mp4"
+ ],
+ "frames": 16,
+ "size": 64
+}
+500 video, başarılı 500, 40.5 video/s, 31.1 MB/s
+1000 video, başarılı 1000, 38.5 video/s, 29.8 MB/s
+1500 video, başarılı 1500, 40.1 video/s, 32.3 MB/s
+2000 video, başarılı 2000, 41.5 video/s, 33.7 MB/s
+2500 video, başarılı 2500, 42.5 video/s, 35.0 MB/s
+3000 video, başarılı 3000, 43.4 video/s, 35.8 MB/s
+3500 video, başarılı 3500, 44.2 video/s, 35.6 MB/s
+4000 video, başarılı 4000, 44.4 video/s, 36.1 MB/s
+4500 video, başarılı 4500, 44.8 video/s, 36.5 MB/s
+5000 video, başarılı 5000, 44.8 video/s, 35.9 MB/s
+{
+ "tar": 15,
+ "csv_head": "ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\n---MaV1RQGE.0,digital,\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\n---MaV1RQGE.1,digital,\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l",
+ "http": 200,
+ "video": 5485,
+ "basarili": 5485,
+ "hatalar": {},
+ "saniye": 121.4,
+ "video_per_s": 45.18,
+ "MB": 4425.9,
+ "MB_per_s": 36.5,
+ "ilk_adlar": [
+  "VideoUFO/9OSdnvxuMkU.0.mp4",
+  "VideoUFO/9OSdnvxuMkU.7.mp4",
+  "VideoUFO/9PB6iJQQvsw.1.mp4",
+  "VideoUFO/9Pt1F7wcORo.4.mp4",
+  "VideoUFO/9QNhplFO6eM.0.mp4"
+ ],
+ "frames": 16,
+ "size": 64
+}
+500 video, başarılı 500, 42.3 video/s, 32.7 MB/s
+1000 video, başarılı 1000, 44.1 video/s, 35.6 MB/s
+1500 video, başarılı 1500, 45.1 video/s, 36.3 MB/s
+2000 video, başarılı 2000, 45.4 video/s, 35.9 MB/s
+2500 video, başarılı 2500, 46.0 video/s, 36.7 MB/s
+3000 video, başarılı 3000, 46.0 video/s, 36.6 MB/s
+3500 video, başarılı 3500, 46.2 video/s, 36.9 MB/s
+4000 video, başarılı 4000, 46.5 video/s, 37.0 MB/s
+4500 video, başarılı 4500, 46.7 video/s, 37.3 MB/s
+5000 video, başarılı 5000, 46.7 video/s, 37.5 MB/s
+{
+ "tar": 16,
+ "csv_head": "ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\n---MaV1RQGE.0,digital,\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\n---MaV1RQGE.1,digital,\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l",
+ "http": 200,
+ "video": 5485,
+ "basarili": 5485,
+ "hatalar": {},
+ "saniye": 116.8,
+ "video_per_s": 46.98,
+ "MB": 4379.4,
+ "MB_per_s": 37.5,
+ "ilk_adlar": [
+  "VideoUFO/0d9NIqpQCQo.3.mp4",
+  "VideoUFO/0dRoTKZ494U.11.mp4",
+  "VideoUFO/0dRoTKZ494U.7.mp4",
+  "VideoUFO/0daeaiXL5Cg.1.mp4",
+  "VideoUFO/0eozL4NXlKI.0.mp4"
+ ],
+ "frames": 16,
+ "size": 64
+}

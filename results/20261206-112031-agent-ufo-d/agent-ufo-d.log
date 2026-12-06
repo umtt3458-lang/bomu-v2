@@ -1,0 +1,193 @@
+[{"stream_name":"stdout","time":23.892265634,"data":"500 video, başarılı 500, 37.8 video/s, 31.3 MB/s\n"}
+,{"stream_name":"stdout","time":33.527965994,"data":"1000 video, başarılı 1000, 43.7 video/s, 35.6 MB/s\n"}
+,{"stream_name":"stdout","time":43.98256024,"data":"1500 video, başarılı 1500, 45.0 video/s, 38.6 MB/s\n"}
+,{"stream_name":"stdout","time":53.78762574,"data":"2000 video, başarılı 2000, 46.4 video/s, 38.7 MB/s\n"}
+,{"stream_name":"stdout","time":63.759795945,"data":"2500 video, başarılı 2500, 47.1 video/s, 38.0 MB/s\n"}
+,{"stream_name":"stdout","time":73.936139582,"data":"3000 video, başarılı 3000, 47.4 video/s, 38.0 MB/s\n"}
+,{"stream_name":"stdout","time":83.888305467,"data":"3500 video, başarılı 3500, 47.8 video/s, 38.6 MB/s\n"}
+,{"stream_name":"stdout","time":94.32942027,"data":"4000 video, başarılı 4000, 47.8 video/s, 39.0 MB/s\n"}
+,{"stream_name":"stdout","time":104.293570338,"data":"4500 video, başarılı 4500, 48.1 video/s, 39.0 MB/s\n"}
+,{"stream_name":"stdout","time":114.061253328,"data":"5000 video, başarılı 5000, 48.4 video/s, 38.8 MB/s\n"}
+,{"stream_name":"stdout","time":136.939603681,"data":"{\n"}
+,{"stream_name":"stdout","time":136.939642998,"data":" \"tar\": 11,\n"}
+,{"stream_name":"stdout","time":136.93965148,"data":" \"csv_head\": \"ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\\n---MaV1RQGE.0,digital,\\\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\\\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\\n---MaV1RQGE.1,digital,\\\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l\",\n"}
+,{"stream_name":"stdout","time":136.939671367,"data":" \"http\": 200,\n"}
+,{"stream_name":"stdout","time":136.939676415,"data":" \"video\": 5485,\n"}
+,{"stream_name":"stdout","time":136.939681017,"data":" \"basarili\": 5485,\n"}
+,{"stream_name":"stdout","time":136.939686121,"data":" \"hatalar\": {},\n"}
+,{"stream_name":"stdout","time":136.939693036,"data":" \"saniye\": 113.0,\n"}
+,{"stream_name":"stdout","time":136.939799682,"data":" \"video_per_s\": 48.56,\n"}
+,{"stream_name":"stdout","time":136.939943042,"data":" \"MB\": 4397.1,\n"}
+,{"stream_name":"stdout","time":136.939954926,"data":" \"MB_per_s\": 38.9,\n"}
+,{"stream_name":"stdout","time":136.939960646,"data":" \"ilk_adlar\": [\n"}
+,{"stream_name":"stdout","time":136.939965956,"data":"  \"VideoUFO/jb1bL8xTqAs.21.mp4\",\n"}
+,{"stream_name":"stdout","time":136.93997118,"data":"  \"VideoUFO/jb1bL8xTqAs.4.mp4\",\n"}
+,{"stream_name":"stdout","time":136.939976231,"data":"  \"VideoUFO/jbh-MQ6kwhE.3.mp4\",\n"}
+,{"stream_name":"stdout","time":136.939997261,"data":"  \"VideoUFO/jbjBga9etpQ.22.mp4\",\n"}
+,{"stream_name":"stdout","time":136.940001163,"data":"  \"VideoUFO/jcYtqt5V-Xc.0.mp4\"\n"}
+,{"stream_name":"stdout","time":136.940004574,"data":" ],\n"}
+,{"stream_name":"stdout","time":136.940007916,"data":" \"frames\": 16,\n"}
+,{"stream_name":"stdout","time":136.940012093,"data":" \"size\": 64\n"}
+,{"stream_name":"stdout","time":136.940015583,"data":"}\n"}
+,{"stream_name":"stdout","time":136.940018788,"data":"500 video, başarılı 500, 42.6 video/s, 34.3 MB/s\n"}
+,{"stream_name":"stdout","time":147.013576915,"data":"1000 video, başarılı 1000, 45.9 video/s, 36.3 MB/s\n"}
+,{"stream_name":"stdout","time":156.663854448,"data":"1500 video, başarılı 1500, 47.7 video/s, 36.9 MB/s\n"}
+,{"stream_name":"stdout","time":167.03390781,"data":"2000 video, başarılı 2000, 47.8 video/s, 37.1 MB/s\n"}
+,{"stream_name":"stdout","time":177.490426796,"data":"2500 video, başarılı 2500, 47.8 video/s, 37.4 MB/s\n"}
+,{"stream_name":"stdout","time":187.709275032,"data":"3000 video, başarılı 3000, 48.0 video/s, 38.1 MB/s\n"}
+,{"stream_name":"stdout","time":198.130215523,"data":"3500 video, başarılı 3500, 48.0 video/s, 38.2 MB/s\n"}
+,{"stream_name":"stdout","time":208.175505418,"data":"4000 video, başarılı 4000, 48.2 video/s, 38.4 MB/s\n"}
+,{"stream_name":"stdout","time":218.573434271,"data":"4500 video, başarılı 4500, 48.2 video/s, 38.4 MB/s\n"}
+,{"stream_name":"stdout","time":228.449424175,"data":"5000 video, başarılı 5000, 48.4 video/s, 38.8 MB/s\n"}
+,{"stream_name":"stdout","time":250.925337973,"data":"{\n"}
+,{"stream_name":"stdout","time":250.925466593,"data":" \"tar\": 12,\n"}
+,{"stream_name":"stdout","time":250.925482303,"data":" \"csv_head\": \"ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\\n---MaV1RQGE.0,digital,\\\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\\\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\\n---MaV1RQGE.1,digital,\\\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l\",\n"}
+,{"stream_name":"stdout","time":250.925501689,"data":" \"http\": 200,\n"}
+,{"stream_name":"stdout","time":250.925507464,"data":" \"video\": 5485,\n"}
+,{"stream_name":"stdout","time":250.925678173,"data":" \"basarili\": 5485,\n"}
+,{"stream_name":"stdout","time":250.925687264,"data":" \"hatalar\": {},\n"}
+,{"stream_name":"stdout","time":250.92569164,"data":" \"saniye\": 112.7,\n"}
+,{"stream_name":"stdout","time":250.92569622,"data":" \"video_per_s\": 48.66,\n"}
+,{"stream_name":"stdout","time":250.925700918,"data":" \"MB\": 4413.8,\n"}
+,{"stream_name":"stdout","time":250.925720464,"data":" \"MB_per_s\": 39.2,\n"}
+,{"stream_name":"stdout","time":250.925724563,"data":" \"ilk_adlar\": [\n"}
+,{"stream_name":"stdout","time":250.925728474,"data":"  \"VideoUFO/YOXjtD7zWk8.4.mp4\",\n"}
+,{"stream_name":"stdout","time":250.925732486,"data":"  \"VideoUFO/YOewjxF7pw0.3.mp4\",\n"}
+,{"stream_name":"stdout","time":250.925736397,"data":"  \"VideoUFO/YOewjxF7pw0.4.mp4\",\n"}
+,{"stream_name":"stdout","time":250.925740295,"data":"  \"VideoUFO/YPQ0HSNp9Ng.0.mp4\",\n"}
+,{"stream_name":"stdout","time":250.925744238,"data":"  \"VideoUFO/YPv_KTJqFrY.1.mp4\"\n"}
+,{"stream_name":"stdout","time":250.925761154,"data":" ],\n"}
+,{"stream_name":"stdout","time":250.925765196,"data":" \"frames\": 16,\n"}
+,{"stream_name":"stdout","time":250.925769894,"data":" \"size\": 64\n"}
+,{"stream_name":"stdout","time":250.925888915,"data":"}\n"}
+,{"stream_name":"stdout","time":250.925895367,"data":"500 video, başarılı 500, 43.3 video/s, 32.9 MB/s\n"}
+,{"stream_name":"stdout","time":260.844736576,"data":"1000 video, başarılı 1000, 46.6 video/s, 35.4 MB/s\n"}
+,{"stream_name":"stdout","time":271.196874517,"data":"1500 video, başarılı 1500, 47.1 video/s, 36.4 MB/s\n"}
+,{"stream_name":"stdout","time":281.352062432,"data":"2000 video, başarılı 2000, 47.6 video/s, 36.4 MB/s\n"}
+,{"stream_name":"stdout","time":291.193064569,"data":"2500 video, başarılı 2500, 48.2 video/s, 36.4 MB/s\n"}
+,{"stream_name":"stdout","time":301.732039943,"data":"3000 video, başarılı 3000, 48.1 video/s, 36.9 MB/s\n"}
+,{"stream_name":"stdout","time":311.479339735,"data":"3500 video, başarılı 3500, 48.5 video/s, 37.2 MB/s\n"}
+,{"stream_name":"stdout","time":321.704602649,"data":"4000 video, başarılı 4000, 48.6 video/s, 37.7 MB/s\n"}
+,{"stream_name":"stdout","time":332.32588188,"data":"4500 video, başarılı 4500, 48.4 video/s, 38.0 MB/s\n"}
+,{"stream_name":"stdout","time":342.671762199,"data":"5000 video, başarılı 5000, 48.4 video/s, 38.1 MB/s\n"}
+,{"stream_name":"stdout","time":365.668088759,"data":"{\n"}
+,{"stream_name":"stdout","time":365.668734366,"data":" \"tar\": 13,\n"}
+,{"stream_name":"stdout","time":365.668797393,"data":" \"csv_head\": \"ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\\n---MaV1RQGE.0,digital,\\\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\\\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\\n---MaV1RQGE.1,digital,\\\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l\",\n"}
+,{"stream_name":"stdout","time":365.668818205,"data":" \"http\": 200,\n"}
+,{"stream_name":"stdout","time":365.668842462,"data":" \"video\": 5485,\n"}
+,{"stream_name":"stdout","time":365.668846507,"data":" \"basarili\": 5485,\n"}
+,{"stream_name":"stdout","time":365.668850113,"data":" \"hatalar\": {},\n"}
+,{"stream_name":"stdout","time":365.668853939,"data":" \"saniye\": 112.8,\n"}
+,{"stream_name":"stdout","time":365.668886603,"data":" \"video_per_s\": 48.63,\n"}
+,{"stream_name":"stdout","time":365.668891717,"data":" \"MB\": 4388.0,\n"}
+,{"stream_name":"stdout","time":365.668895602,"data":" \"MB_per_s\": 38.9,\n"}
+,{"stream_name":"stdout","time":365.668899101,"data":" \"ilk_adlar\": [\n"}
+,{"stream_name":"stdout","time":365.668902993,"data":"  \"VideoUFO/GBUm8_s5ZAU.0.mp4\",\n"}
+,{"stream_name":"stdout","time":365.668907086,"data":"  \"VideoUFO/GBZDY3jICLY.1.mp4\",\n"}
+,{"stream_name":"stdout","time":365.668911911,"data":"  \"VideoUFO/GBfQ7jWoIJU.8.mp4\",\n"}
+,{"stream_name":"stdout","time":365.668918842,"data":"  \"VideoUFO/GCDjgoz8Ofs.30.mp4\",\n"}
+,{"stream_name":"stdout","time":365.668924998,"data":"  \"VideoUFO/GCbyyIAnr7Y.0.mp4\"\n"}
+,{"stream_name":"stdout","time":365.668930953,"data":" ],\n"}
+,{"stream_name":"stdout","time":365.668936396,"data":" \"frames\": 16,\n"}
+,{"stream_name":"stdout","time":365.668942617,"data":" \"size\": 64\n"}
+,{"stream_name":"stdout","time":365.669074113,"data":"}\n"}
+,{"stream_name":"stdout","time":365.669083052,"data":"500 video, başarılı 500, 41.4 video/s, 32.0 MB/s\n"}
+,{"stream_name":"stdout","time":375.921146769,"data":"1000 video, başarılı 1000, 44.8 video/s, 34.3 MB/s\n"}
+,{"stream_name":"stdout","time":385.661290039,"data":"1500 video, başarılı 1500, 46.8 video/s, 36.5 MB/s\n"}
+,{"stream_name":"stdout","time":395.960706846,"data":"2000 video, başarılı 2000, 47.2 video/s, 37.5 MB/s\n"}
+,{"stream_name":"stdout","time":406.681063643,"data":"2500 video, başarılı 2500, 47.1 video/s, 37.3 MB/s\n"}
+,{"stream_name":"stdout","time":416.931329972,"data":"3000 video, başarılı 3000, 47.4 video/s, 37.7 MB/s\n"}
+,{"stream_name":"stdout","time":427.426416107,"data":"3500 video, başarılı 3500, 47.4 video/s, 38.0 MB/s\n"}
+,{"stream_name":"stdout","time":437.760747138,"data":"4000 video, başarılı 4000, 47.5 video/s, 37.9 MB/s\n"}
+,{"stream_name":"stdout","time":448.077113692,"data":"4500 video, başarılı 4500, 47.6 video/s, 38.2 MB/s\n"}
+,{"stream_name":"stdout","time":458.334822368,"data":"5000 video, başarılı 5000, 47.7 video/s, 38.5 MB/s\n"}
+,{"stream_name":"stdout","time":481.590656638,"data":"{\n"}
+,{"stream_name":"stdout","time":481.590751507,"data":" \"tar\": 14,\n"}
+,{"stream_name":"stdout","time":481.590761408,"data":" \"csv_head\": \"ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\\n---MaV1RQGE.0,digital,\\\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\\\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\\n---MaV1RQGE.1,digital,\\\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l\",\n"}
+,{"stream_name":"stdout","time":481.590785515,"data":" \"http\": 200,\n"}
+,{"stream_name":"stdout","time":481.590790328,"data":" \"video\": 5485,\n"}
+,{"stream_name":"stdout","time":481.590794623,"data":" \"basarili\": 5485,\n"}
+,{"stream_name":"stdout","time":481.590798649,"data":" \"hatalar\": {},\n"}
+,{"stream_name":"stdout","time":481.590802435,"data":" \"saniye\": 114.2,\n"}
+,{"stream_name":"stdout","time":481.590827447,"data":" \"video_per_s\": 48.01,\n"}
+,{"stream_name":"stdout","time":481.590832202,"data":" \"MB\": 4430.6,\n"}
+,{"stream_name":"stdout","time":481.59083606,"data":" \"MB_per_s\": 38.8,\n"}
+,{"stream_name":"stdout","time":481.59084015,"data":" \"ilk_adlar\": [\n"}
+,{"stream_name":"stdout","time":481.590844015,"data":"  \"VideoUFO/y5rIqOziUH8.0.mp4\",\n"}
+,{"stream_name":"stdout","time":481.590848169,"data":"  \"VideoUFO/y62NH3fCWqk.0.mp4\",\n"}
+,{"stream_name":"stdout","time":481.590852022,"data":"  \"VideoUFO/y6aWUVdDaNw.2.mp4\",\n"}
+,{"stream_name":"stdout","time":481.590855976,"data":"  \"VideoUFO/y6aWUVdDaNw.4.mp4\",\n"}
+,{"stream_name":"stdout","time":481.590859837,"data":"  \"VideoUFO/y6u_l3vFDtg.1.mp4\"\n"}
+,{"stream_name":"stdout","time":481.590863881,"data":" ],\n"}
+,{"stream_name":"stdout","time":481.590867579,"data":" \"frames\": 16,\n"}
+,{"stream_name":"stdout","time":481.590871418,"data":" \"size\": 64\n"}
+,{"stream_name":"stdout","time":481.590875172,"data":"}\n"}
+,{"stream_name":"stdout","time":481.590879235,"data":"500 video, başarılı 500, 40.5 video/s, 31.1 MB/s\n"}
+,{"stream_name":"stdout","time":495.240567323,"data":"1000 video, başarılı 1000, 38.5 video/s, 29.8 MB/s\n"}
+,{"stream_name":"stdout","time":506.644893813,"data":"1500 video, başarılı 1500, 40.1 video/s, 32.3 MB/s\n"}
+,{"stream_name":"stdout","time":517.435713896,"data":"2000 video, başarılı 2000, 41.5 video/s, 33.7 MB/s\n"}
+,{"stream_name":"stdout","time":528.021921413,"data":"2500 video, başarılı 2500, 42.5 video/s, 35.0 MB/s\n"}
+,{"stream_name":"stdout","time":538.30085834,"data":"3000 video, başarılı 3000, 43.4 video/s, 35.8 MB/s\n"}
+,{"stream_name":"stdout","time":548.491980409,"data":"3500 video, başarılı 3500, 44.2 video/s, 35.6 MB/s\n"}
+,{"stream_name":"stdout","time":559.32266414,"data":"4000 video, başarılı 4000, 44.4 video/s, 36.1 MB/s\n"}
+,{"stream_name":"stdout","time":569.802097003,"data":"4500 video, başarılı 4500, 44.8 video/s, 36.5 MB/s\n"}
+,{"stream_name":"stdout","time":580.967574345,"data":"5000 video, başarılı 5000, 44.8 video/s, 35.9 MB/s\n"}
+,{"stream_name":"stdout","time":604.098027951,"data":"{\n"}
+,{"stream_name":"stdout","time":604.098064522,"data":" \"tar\": 15,\n"}
+,{"stream_name":"stdout","time":604.098070858,"data":" \"csv_head\": \"ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\\n---MaV1RQGE.0,digital,\\\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\\\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\\n---MaV1RQGE.1,digital,\\\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l\",\n"}
+,{"stream_name":"stdout","time":604.098092564,"data":" \"http\": 200,\n"}
+,{"stream_name":"stdout","time":604.098096909,"data":" \"video\": 5485,\n"}
+,{"stream_name":"stdout","time":604.098100817,"data":" \"basarili\": 5485,\n"}
+,{"stream_name":"stdout","time":604.098104454,"data":" \"hatalar\": {},\n"}
+,{"stream_name":"stdout","time":604.098108262,"data":" \"saniye\": 121.4,\n"}
+,{"stream_name":"stdout","time":604.098112388,"data":" \"video_per_s\": 45.18,\n"}
+,{"stream_name":"stdout","time":604.098116608,"data":" \"MB\": 4425.9,\n"}
+,{"stream_name":"stdout","time":604.098120054,"data":" \"MB_per_s\": 36.5,\n"}
+,{"stream_name":"stdout","time":604.098123573,"data":" \"ilk_adlar\": [\n"}
+,{"stream_name":"stdout","time":604.098127626,"data":"  \"VideoUFO/9OSdnvxuMkU.0.mp4\",\n"}
+,{"stream_name":"stdout","time":604.098131705,"data":"  \"VideoUFO/9OSdnvxuMkU.7.mp4\",\n"}
+,{"stream_name":"stdout","time":604.098135653,"data":"  \"VideoUFO/9PB6iJQQvsw.1.mp4\",\n"}
+,{"stream_name":"stdout","time":604.098139822,"data":"  \"VideoUFO/9Pt1F7wcORo.4.mp4\",\n"}
+,{"stream_name":"stdout","time":604.09814413,"data":"  \"VideoUFO/9QNhplFO6eM.0.mp4\"\n"}
+,{"stream_name":"stdout","time":604.098148227,"data":" ],\n"}
+,{"stream_name":"stdout","time":604.098151686,"data":" \"frames\": 16,\n"}
+,{"stream_name":"stdout","time":604.098155557,"data":" \"size\": 64\n"}
+,{"stream_name":"stdout","time":604.098159448,"data":"}\n"}
+,{"stream_name":"stdout","time":604.098163187,"data":"500 video, başarılı 500, 42.3 video/s, 32.7 MB/s\n"}
+,{"stream_name":"stdout","time":614.928433503,"data":"1000 video, başarılı 1000, 44.1 video/s, 35.6 MB/s\n"}
+,{"stream_name":"stdout","time":625.536741089,"data":"1500 video, başarılı 1500, 45.1 video/s, 36.3 MB/s\n"}
+,{"stream_name":"stdout","time":636.295420316,"data":"2000 video, başarılı 2000, 45.4 video/s, 35.9 MB/s\n"}
+,{"stream_name":"stdout","time":646.683279619,"data":"2500 video, başarılı 2500, 46.0 video/s, 36.7 MB/s\n"}
+,{"stream_name":"stdout","time":657.543935786,"data":"3000 video, başarılı 3000, 46.0 video/s, 36.6 MB/s\n"}
+,{"stream_name":"stdout","time":668.041289318,"data":"3500 video, başarılı 3500, 46.2 video/s, 36.9 MB/s\n"}
+,{"stream_name":"stdout","time":678.293441357,"data":"4000 video, başarılı 4000, 46.5 video/s, 37.0 MB/s\n"}
+,{"stream_name":"stdout","time":688.577580959,"data":"4500 video, başarılı 4500, 46.7 video/s, 37.3 MB/s\n"}
+,{"stream_name":"stdout","time":699.386339322,"data":"5000 video, başarılı 5000, 46.7 video/s, 37.5 MB/s\n"}
+,{"stream_name":"stdout","time":710.123658253,"data":"{\n"}
+,{"stream_name":"stdout","time":710.123706608,"data":" \"tar\": 16,\n"}
+,{"stream_name":"stdout","time":710.123714493,"data":" \"csv_head\": \"ID,Topic,Detailed Caption,Brief Caption,Start Time,End Time,Aesthetic Quality,Background Consistency,Dynamic Degree,Imaging Quality,Motion Smoothness,Subject Consistency\\n---MaV1RQGE.0,digital,\\\"The video opens with a scene of a young woman sitting at a desk in a dimly lit room. She is wearing a denim jacket and appears to be working on a computer. The room is decorated with various items, including a bookshelf filled with books and a small desk lamp. The lighting is primarily blue and red, creating a vibrant atmosphere.  As the video progresses, the camera zooms in on the woman, who is now looking at her computer screen with a concerned expression. She rubs her face with her hand, indicating frustration or confusion. The camera then focuses on her face, capturing her emotions more closely.  The background remains consistent throughout the video, with the same blue and red lighting and the same items on the desk. The woman's actions and expressions are the main focus of the video, with no significant changes in the environment or objects.\\\",A young woman is sitting at a desk in a dark room with neon lights she is wearing a denim jacket and appears to be working on a computer.,0:00:00.000,0:00:04.040,0.4617408514022827,0.896630859375,1,0.4082986922311311,0.987255229098584,0.762655952423811\\n---MaV1RQGE.1,digital,\\\"The video begins with a person sitting at a desk, working on a computer. The person is wearing a denim jacket and appears to be focused on their task. The room is dimly l\",\n"}
+,{"stream_name":"stdout","time":710.12374562,"data":" \"http\": 200,\n"}
+,{"stream_name":"stdout","time":710.123748504,"data":" \"video\": 5485,\n"}
+,{"stream_name":"stdout","time":710.12375115,"data":" \"basarili\": 5485,\n"}
+,{"stream_name":"stdout","time":710.123753683,"data":" \"hatalar\": {},\n"}
+,{"stream_name":"stdout","time":710.123756059,"data":" \"saniye\": 116.8,\n"}
+,{"stream_name":"stdout","time":710.123758446,"data":" \"video_per_s\": 46.98,\n"}
+,{"stream_name":"stdout","time":710.123761779,"data":" \"MB\": 4379.4,\n"}
+,{"stream_name":"stdout","time":710.123765442,"data":" \"MB_per_s\": 37.5,\n"}
+,{"stream_name":"stdout","time":710.123769007,"data":" \"ilk_adlar\": [\n"}
+,{"stream_name":"stdout","time":710.123772607,"data":"  \"VideoUFO/0d9NIqpQCQo.3.mp4\",\n"}
+,{"stream_name":"stdout","time":710.123782534,"data":"  \"VideoUFO/0dRoTKZ494U.11.mp4\",\n"}
+,{"stream_name":"stdout","time":710.123786839,"data":"  \"VideoUFO/0dRoTKZ494U.7.mp4\",\n"}
+,{"stream_name":"stdout","time":710.12379085,"data":"  \"VideoUFO/0daeaiXL5Cg.1.mp4\",\n"}
+,{"stream_name":"stdout","time":710.123794891,"data":"  \"VideoUFO/0eozL4NXlKI.0.mp4\"\n"}
+,{"stream_name":"stdout","time":710.123798754,"data":" ],\n"}
+,{"stream_name":"stdout","time":710.123803084,"data":" \"frames\": 16,\n"}
+,{"stream_name":"stdout","time":710.123807022,"data":" \"size\": 64\n"}
+,{"stream_name":"stdout","time":710.123811156,"data":"}\n"}
+,{"stream_name":"stderr","time":714.528079873,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":714.52812377,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":715.023842907,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":715.023876851,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":716.656200634,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":718.298620387,"data":"[NbConvertApp] Writing 306377 bytes to __results__.html\n"}
+]
