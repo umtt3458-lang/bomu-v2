@@ -1,0 +1,30 @@
+[{"stream_name":"stdout","time":13.72000678,"data":"50000 satır\n"}
+,{"stream_name":"stdout","time":18.07167708,"data":"100000 satır\n"}
+,{"stream_name":"stdout","time":22.490738065,"data":"150000 satır\n"}
+,{"stream_name":"stdout","time":27.086276031,"data":"200000 satır\n"}
+,{"stream_name":"stdout","time":31.734277718,"data":"250000 satır\n"}
+,{"stream_name":"stdout","time":36.128649293,"data":"300000 satır\n"}
+,{"stream_name":"stdout","time":40.937909034,"data":"350000 satır\n"}
+,{"stream_name":"stdout","time":45.98454146,"data":"400000 satır\n"}
+,{"stream_name":"stdout","time":50.191779894,"data":"450000 satır\n"}
+,{"stream_name":"stdout","time":54.45505613,"data":"500000 satır\n"}
+,{"stream_name":"stdout","time":59.902806401,"data":"550000 satır\n"}
+,{"stream_name":"stdout","time":64.116256523,"data":"600000 satır\n"}
+,{"stream_name":"stdout","time":68.213470129,"data":"650000 satır\n"}
+,{"stream_name":"stdout","time":73.844407012,"data":"700000 satır\n"}
+,{"stream_name":"stdout","time":78.014671479,"data":"750000 satır\n"}
+,{"stream_name":"stdout","time":82.292266649,"data":"800000 satır\n"}
+,{"stream_name":"stdout","time":88.052917786,"data":"850000 satır\n"}
+,{"stream_name":"stdout","time":92.613887157,"data":"900000 satır\n"}
+,{"stream_name":"stdout","time":96.755516595,"data":"950000 satır\n"}
+,{"stream_name":"stdout","time":101.19063884,"data":"1000000 satır\n"}
+,{"stream_name":"stdout","time":105.495883536,"data":"1050000 satır\n"}
+,{"stream_name":"stdout","time":111.247053864,"data":"1091712 satır\n"}
+,{"stream_name":"stdout","time":125.699671508,"data":"{\"satir\": 1091712, \"format\": \"parquet\", \"sozluk\": 180901, \"en_sik\": [[\"background\", 696043], [\"white\", 403826], [\"wearing\", 374605], [\"close-up\", 317046], [\"features\", 311805], [\"blue\", 306065], [\"screen\", 305260], [\"text\", 304417], [\"possibly\", 293638], [\"suggesting\", 281153], [\"setting\", 274704], [\"various\", 258701], [\"standing\", 257958], [\"black\", 253047], [\"visible\", 243021], [\"depicts\", 241964], [\"holding\", 225789], [\"large\", 221856], [\"person\", 219306], [\"red\", 217181], [\"dark\", 207761], [\"indicating\", 205127], [\"man\", 191063], [\"green\", 171510], [\"sky\", 163989], [\"top\", 162034], [\"remai\n"}
+,{"stream_name":"stderr","time":129.070343315,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":129.070383781,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":129.4767542,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":129.476782254,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":130.421775179,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":131.729391953,"data":"[NbConvertApp] Writing 291801 bytes to __results__.html\n"}
+]

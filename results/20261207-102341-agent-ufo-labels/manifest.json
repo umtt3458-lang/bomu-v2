@@ -1,0 +1,17 @@
+{
+ "commit": "a649ee1ca72c",
+ "request": "RUN_UFO_LABELS.json",
+ "slug": "agent-ufo-labels",
+ "script": "experiments/ufo_labels.py",
+ "args": [
+  "--out",
+  "/kaggle/working/results/ufo_labels"
+ ],
+ "inputs": [],
+ "python": "3.13.18",
+ "started_utc": "2026-12-07T10:23:46Z",
+ "files": {
+  "experiments/ufo_labels.py": "9c73681c56c7b59e"
+ },
+ "torch": "2.11.0+cpu"
+}

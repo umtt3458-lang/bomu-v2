@@ -1,10 +1,10 @@
 {
-  "run_id": "20261207-101312-agent-ufo-h",
-  "kernel": "agent-ufo-h",
-  "script": "experiments/videoufo_probe.py",
+  "run_id": "20261207-102341-agent-ufo-labels",
+  "kernel": "agent-ufo-labels",
+  "script": "experiments/ufo_labels.py",
   "gpu": false,
   "status": "complete",
-  "output_dir": "results/20261207-101312-agent-ufo-h",
-  "note": " | 50MB üstü silindi: ufo_5485.npy, ufo_5485.npy",
-  "duration_min": 11.0
+  "output_dir": "results/20261207-102341-agent-ufo-labels",
+  "note": " | 50MB üstü silindi: labels.parquet",
+  "duration_min": 3.2
 }
