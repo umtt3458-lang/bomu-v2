@@ -1,0 +1,23 @@
+{
+ "script": "experiments/videoufo_probe.py",
+ "args": [
+  "--out",
+  "/kaggle/working/results/ufo_H",
+  "--tars",
+  "17,18",
+  "--size",
+  "128",
+  "--max-clips",
+  "6000",
+  "--max-minutes",
+  "20"
+ ],
+ "gpu": false,
+ "internet": true,
+ "timeout_minutes": 100,
+ "extra_files": [
+  "experiments/pexels_probe.py"
+ ],
+ "slug": "agent-ufo-h",
+ "note": "VideoUFO tar 17-18, 128px (~11k klip)"
+}
