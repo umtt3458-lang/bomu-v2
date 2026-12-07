@@ -416,19 +416,21 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_H2.json",
-   "status": "pending",
+   "status": "running",
    "after": [
     "RUN_VIDEO_AE_H.json",
     "RUN_UFO_H.json"
-   ]
+   ],
+   "account": 4
   },
   {
    "request": "RUN_VIDEO_LATENT_H3.json",
-   "status": "pending",
+   "status": "running",
    "after": [
     "RUN_VIDEO_AE_H.json",
     "RUN_UFO_H.json"
-   ]
+   ],
+   "account": 4
   }
  ],
  "accounts": [
