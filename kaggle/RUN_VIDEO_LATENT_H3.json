@@ -31,7 +31,8 @@
   "src/video/__init__.py",
   "src/video/ae.py",
   "src/video/model.py",
-  "src/video/synth.py"
+  "src/video/synth.py",
+  "src/video/labels.py"
  ],
  "slug": "agent-video-latent-h3",
  "note": "latent 128px, base 96, 180 dk",

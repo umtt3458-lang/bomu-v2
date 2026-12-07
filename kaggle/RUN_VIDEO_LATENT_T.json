@@ -1,0 +1,49 @@
+{
+ "script": "experiments/video_latent.py",
+ "args": [
+  "--out",
+  "/kaggle/working/results/video_latent_t",
+  "--train-min",
+  "150",
+  "--evals",
+  "4",
+  "--tconv",
+  "--base",
+  "64",
+  "--topic-cond",
+  "12",
+  "--topic-min",
+  "100",
+  "--cfg",
+  "3.0"
+ ],
+ "gpu": true,
+ "internet": false,
+ "timeout_minutes": 260,
+ "extra_files": [
+  "experiments/video_toy.py",
+  "src/diffusion/__init__.py",
+  "src/diffusion/fewstep.py",
+  "src/diffusion/flow.py",
+  "src/diffusion/memory.py",
+  "src/diffusion/model.py",
+  "src/diffusion/quant.py",
+  "src/diffusion/train_utils.py",
+  "src/understand/__init__.py",
+  "src/understand/common.py",
+  "src/understand/features_math.py",
+  "src/understand/patch_dict.py",
+  "src/understand/probe.py",
+  "src/video/__init__.py",
+  "src/video/ae.py",
+  "src/video/model.py",
+  "src/video/synth.py",
+  "src/video/labels.py"
+ ],
+ "slug": "agent-video-latent-t",
+ "note": "konu kosullu latent 128px (12 konu, CFG 3)",
+ "inputs": [
+  "agent-ufo-h",
+  "agent-video-ae-h"
+ ]
+}
