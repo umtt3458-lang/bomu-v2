@@ -43,19 +43,21 @@ def load_names(root):
     return names
 
 
-def topic_table_from_csv(src, ids, chunk=100000):
-    """VideoUFO.csv'den (URL ya da yol) yalnızca istenen id'lerin konusunu akıtarak okur -> {id: {"topic": ...}}."""
-    import pandas as pd
+def topic_table_from_csv(src, ids):
+    """VideoUFO.csv'den (URL ya da yol) yalnızca istenen id'lerin konusunu akıtarak okur -> {id: {"topic": ...}}. Yalnızca standart kütüphane."""
+    import csv
+    import io
     ids = set(ids)
     out = {}
-    stream = src
     if str(src).startswith("http"):
         import requests
         resp = requests.get(src, stream=True, timeout=300)
         resp.raise_for_status()
-        stream = resp.raw
-    for df in pd.read_csv(stream, usecols=["ID", "Topic"], chunksize=chunk):
-        for i, t in zip(df["ID"], df["Topic"]):
-            if i in ids:
-                out[i] = {"topic": t}
+        text = io.TextIOWrapper(resp.raw, encoding="utf-8", newline="")
+        reader = csv.DictReader(text)
+    else:
+        reader = csv.DictReader(open(src, encoding="utf-8", newline=""))
+    for row in reader:
+        if row["ID"] in ids:
+            out[row["ID"]] = {"topic": row["Topic"]}
     return out
