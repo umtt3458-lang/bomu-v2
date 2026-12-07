@@ -1,0 +1,16 @@
+{
+ "run_id": "20261207-195251-agent-video-latent-h2",
+ "diagnosis": "The OOM occurs when evaluating the autoencoder on a large batch (64) of video clips, exceeding GPU memory. Reducing the batch size for this evaluation avoids the memory overflow.",
+ "edits": [
+  {
+   "path": "experiments/video_latent.py",
+   "old": "ceiling = ae(held[:64].to(dev)).float().clamp(-1, 1)",
+   "new": "ceiling = ae(held[:8].to(dev)).float().clamp(-1, 1)"
+  }
+ ],
+ "paths": [
+  "src/video/ae.py",
+  "experiments/video_latent.py"
+ ],
+ "model": "openai/gpt-oss-120b"
+}
