@@ -1,3 +1,3 @@
-Koşu: `20261207-140726-agent-ufo-labels2`, durum: `complete`, süre: 3.2 dk
+Koşu: `20261207-113137-agent-video-latent-h`, durum: `timeout`, süre: 241.0 dk
 
 Bu koşuda metrics.json yok (hata ya da erken durma).
