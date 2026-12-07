@@ -15,7 +15,9 @@
   "--topic-min",
   "100",
   "--cfg",
-  "3.0"
+  "3.0",
+  "--batch",
+  "16"
  ],
  "gpu": true,
  "internet": false,

@@ -416,12 +416,13 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_H2.json",
-   "status": "fixing",
+   "status": "failed",
    "after": [
     "RUN_VIDEO_AE_H.json",
     "RUN_UFO_H.json"
    ],
-   "account": 4
+   "account": 4,
+   "note": "OOM, H4 ile degistirildi"
   },
   {
    "request": "RUN_VIDEO_LATENT_H3.json",
@@ -431,10 +432,18 @@
     "RUN_UFO_H.json"
    ],
    "account": 4,
-   "note": "push_failed"
+   "note": "OOM, H4 ile degistirildi"
   },
   {
    "request": "RUN_VIDEO_LATENT_T.json",
+   "status": "pending",
+   "after": [
+    "RUN_VIDEO_AE_H.json",
+    "RUN_UFO_H.json"
+   ]
+  },
+  {
+   "request": "RUN_VIDEO_LATENT_H4.json",
    "status": "pending",
    "after": [
     "RUN_VIDEO_AE_H.json",

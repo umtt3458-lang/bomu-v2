@@ -124,8 +124,11 @@ def main(argv=None):
         (out / "topics.json").write_text(json.dumps(topics, ensure_ascii=False), encoding="utf-8")
         print(f"konu koşullu: {K} konu {topics[:10]}, etiketli klip {int((cls_all < K).sum())}/{len(cls_all)}", flush=True)
     z_all = encode_all(ae, train, mu, sd, dev)
+    del train   # uint8 klipler (128px'te ~8 GB) GPU'da kalmasın; eğitim yalnızca gizli kodları kullanır
+    if dev.type == "cuda":
+        torch.cuda.empty_cache()
     shape = tuple(z_all.shape[1:])
-    print(f"klipler {len(train)}, gizli şekil {shape}, AE: {src}", flush=True)
+    print(f"klipler {len(z_all)}, gizli şekil {shape}, AE: {src}", flush=True)
     with torch.no_grad(), autocast_ctx(dev.type, "fp16"):
         ceiling = ae(held[:8].to(dev)).float().clamp(-1, 1)
     m = {"config": vars(a), "ae": cfg, "real_clips": temporal_stats(held), "ae_ceiling": temporal_stats(ceiling), "curve": []}
