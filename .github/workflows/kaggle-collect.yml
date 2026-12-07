@@ -32,8 +32,10 @@ jobs:
         env:
           KERNEL_SLUG: ${{ github.event.inputs.slug }}
           KAGGLE_USERNAME: ${{ secrets[format('KAAGLE_USERNAME_{0}', github.event.inputs.account || '1')] || secrets[format('KAGGLE_USERNAME_{0}', github.event.inputs.account || '1')] }}
+          HF_TOKEN: ${{ secrets.HUGGING_FACE_KEY }}
           TOKEN: ${{ secrets[format('KAAGLE_API_{0}', github.event.inputs.account || '1')] || secrets[format('KAGGLE_API_{0}', github.event.inputs.account || '1')] }}
         run: |
+          pip install -q huggingface_hub || true
           if [[ "$TOKEN" == KGAT_* ]]; then export KAGGLE_API_TOKEN="$TOKEN"; else export KAGGLE_KEY="$TOKEN"; fi
           python scripts/kaggle_collect.py
       - name: Tablo ve commit
