@@ -406,12 +406,13 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_H.json",
-   "status": "running",
+   "status": "failed",
    "after": [
     "RUN_VIDEO_AE_H.json",
     "RUN_UFO_H.json"
    ],
-   "account": 4
+   "account": 4,
+   "note": "timeout"
   },
   {
    "request": "RUN_UFO_LABELS.json",
