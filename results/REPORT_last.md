@@ -1,3 +1,3 @@
-Koşu: `20261207-195251-agent-video-latent-h2`, durum: `error`, süre: 6.2 dk
+Koşu: `20261207-210059-agent-video-latent-h4`, durum: `push_failed`, süre: 0.0 dk
 
 Bu koşuda metrics.json yok (hata ya da erken durma).
