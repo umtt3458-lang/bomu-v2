@@ -115,16 +115,29 @@ def main(argv=None):
         print(info)
         return 1
     clips, names, errs, nbytes = [], [], Counter(), 0
-    for i, (name, clip, nb) in enumerate(stream_clips(resp.raw, a.frames, a.stride, a.size, a.workers, a.max_clips,
-                                                      t0 + a.max_minutes * 60)):
-        nbytes += nb
-        if clip is None:
-            errs["decode"] += 1
-        else:
-            clips.append(clip)
-            names.append(name)
-        if (i + 1) % 500 == 0:
-            print(f"{i + 1} video, başarılı {len(clips)}, {(i + 1) / (time.time() - t0):.1f} video/s, {nbytes / 1e6 / (time.time() - t0):.1f} MB/s", flush=True)
+    i = -1
+    for attempt in range(3):   # bağlantı koparsa baştan dene; toplanan klipler korunur (ilk deneme yeterliyse durur)
+        if attempt:
+            time.sleep(15)
+            resp = requests.get(url, stream=True, timeout=120)
+            clips, names, nbytes, i = [], [], 0, -1
+        try:
+            for i, (name, clip, nb) in enumerate(stream_clips(resp.raw, a.frames, a.stride, a.size, a.workers, a.max_clips,
+                                                              t0 + a.max_minutes * 60)):
+                nbytes += nb
+                if clip is None:
+                    errs["decode"] += 1
+                else:
+                    clips.append(clip)
+                    names.append(name)
+                if (i + 1) % 500 == 0:
+                    print(f"{i + 1} video, başarılı {len(clips)}, {(i + 1) / (time.time() - t0):.1f} video/s, {nbytes / 1e6 / (time.time() - t0):.1f} MB/s", flush=True)
+            break
+        except Exception as exc:  # noqa: BLE001 - HF bağlantı kopması vb.
+            info["akis_hatasi"] = f"{type(exc).__name__}: {str(exc)[:120]}"
+            print("akış koptu:", info["akis_hatasi"], f"(alınan klip {len(clips)})", flush=True)
+            if len(clips) >= 1500:
+                break
     secs = time.time() - t0
     info.update({"video": len(clips) + sum(errs.values()), "basarili": len(clips), "hatalar": dict(errs), "saniye": round(secs, 1),
                  "video_per_s": round((len(clips) + sum(errs.values())) / secs, 2), "MB": round(nbytes / 1e6, 1),
