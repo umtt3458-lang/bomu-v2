@@ -1,0 +1,45 @@
+HTTP 502, yeniden deneme 1
+HTTP 502, yeniden deneme 2
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/response.py", line 929, in _error_catcher
+    yield
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/response.py", line 1067, in _raw_read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+urllib3.exceptions.IncompleteRead: IncompleteRead(101430278 bytes read, 4239531002 more expected)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/kaggle/working/job/experiments/videoufo_probe.py", line 145, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/kaggle/working/job/experiments/videoufo_probe.py", line 93, in main
+    rc |= main(_strip(sub) + ["--tar", str(n), "--out", str(Path(a.out) / f"tar{n}")])
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/job/experiments/videoufo_probe.py", line 118, in main
+    for i, (name, clip, nb) in enumerate(stream_clips(resp.raw, a.frames, a.stride, a.size, a.workers, a.max_clips,
+                               ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                                      t0 + a.max_minutes * 60)):
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/working/job/experiments/videoufo_probe.py", line 52, in stream_clips
+    data = tf.extractfile(m).read()
+  File "/usr/lib/python3.13/tarfile.py", line 722, in read
+    b = self.fileobj.read(length)
+  File "/usr/lib/python3.13/tarfile.py", line 555, in read
+    buf = self._read(size)
+  File "/usr/lib/python3.13/tarfile.py", line 563, in _read
+    return self.__read(size)
+           ~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/tarfile.py", line 593, in __read
+    buf = self.fileobj.read(self.bufsize)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/response.py", line 1134, in read
+    data = self._raw_read(amt)
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/response.py", line 1045, in _raw_read
+    with self._error_catcher():
+         ~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/urllib3/response.py", line 949, in _error_catcher
+    raise ProtocolError(arg, e) from e
+urllib3.exceptions.ProtocolError: ('Connection broken: IncompleteRead(101430278 bytes read, 4239531002 more expected)', IncompleteRead(101430278 bytes read, 4239531002 more expected))

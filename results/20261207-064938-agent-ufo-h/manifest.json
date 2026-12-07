@@ -1,0 +1,26 @@
+{
+ "commit": "d58db5531ee8",
+ "request": "RUN_UFO_H.json",
+ "slug": "agent-ufo-h",
+ "script": "experiments/videoufo_probe.py",
+ "args": [
+  "--out",
+  "/kaggle/working/results/ufo_H",
+  "--tars",
+  "17,18",
+  "--size",
+  "128",
+  "--max-clips",
+  "6000",
+  "--max-minutes",
+  "20"
+ ],
+ "inputs": [],
+ "python": "3.13.18",
+ "started_utc": "2026-12-07T06:49:44Z",
+ "files": {
+  "experiments/videoufo_probe.py": "25c7507959a17690",
+  "experiments/pexels_probe.py": "855e5d8c5e01a477"
+ },
+ "torch": "2.11.0+cpu"
+}

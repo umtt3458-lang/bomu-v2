@@ -1,4 +1,4 @@
-[{"stream_name":"stdout","time":248.974503666,"data":"klipler 32810, gizli şekil (8, 8, 16, 16), AE: /kaggle/input/notebooks/asmrnoon/agent-video-ae-w/results/video_ae_w/ae_video.pt\n"}
+[{"stream_name":"stdout","time":248.974503666,"data":"klipler 32810, gizli şekil (8, 8, 16, 16), AE: /kaggle/input/notebooks/kaggle-user/agent-video-ae-w/results/video_ae_w/ae_video.pt\n"}
 ,{"stream_name":"stdout","time":304.40484097,"data":"adım 500 kayıp 1.0827 dk 0.8\n"}
 ,{"stream_name":"stdout","time":351.285980502,"data":"adım 1000 kayıp 0.7726 dk 1.6\n"}
 ,{"stream_name":"stdout","time":398.484207171,"data":"adım 1500 kayıp 0.8794 dk 2.4\n"}

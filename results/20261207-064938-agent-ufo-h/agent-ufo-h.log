@@ -1,0 +1,52 @@
+[{"stream_name":"stdout","time":41.788670486,"data":"HTTP 502, yeniden deneme 1\n"}
+,{"stream_name":"stdout","time":93.568417293,"data":"HTTP 502, yeniden deneme 2\n"}
+,{"stream_name":"stdout","time":191.16705574,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":191.167623276,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/response.py\", line 929, in _error_catcher\n"}
+,{"stream_name":"stdout","time":191.16764883,"data":"    yield\n"}
+,{"stream_name":"stdout","time":191.16765525900001,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/response.py\", line 1067, in _raw_read\n"}
+,{"stream_name":"stdout","time":191.16770549,"data":"    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)\n"}
+,{"stream_name":"stdout","time":191.167718896,"data":"urllib3.exceptions.IncompleteRead: IncompleteRead(101430278 bytes read, 4239531002 more expected)\n"}
+,{"stream_name":"stdout","time":191.16772288,"data":"\n"}
+,{"stream_name":"stdout","time":191.167726171,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stdout","time":191.167729355,"data":"\n"}
+,{"stream_name":"stdout","time":191.167732316,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":191.169355934,"data":"  File \"/kaggle/working/job/experiments/videoufo_probe.py\", line 145, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":191.169392115,"data":"    sys.exit(main())\n"}
+,{"stream_name":"stdout","time":191.169398296,"data":"             ~~~~^^\n"}
+,{"stream_name":"stdout","time":191.169402541,"data":"  File \"/kaggle/working/job/experiments/videoufo_probe.py\", line 93, in main\n"}
+,{"stream_name":"stdout","time":191.169407079,"data":"    rc |= main(_strip(sub) + [\"--tar\", str(n), \"--out\", str(Path(a.out) / f\"tar{n}\")])\n"}
+,{"stream_name":"stdout","time":191.169412202,"data":"          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":191.169417024,"data":"  File \"/kaggle/working/job/experiments/videoufo_probe.py\", line 118, in main\n"}
+,{"stream_name":"stdout","time":191.169421607,"data":"    for i, (name, clip, nb) in enumerate(stream_clips(resp.raw, a.frames, a.stride, a.size, a.workers, a.max_clips,\n"}
+,{"stream_name":"stdout","time":191.169426168,"data":"                               ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":191.169430904,"data":"                                                      t0 + a.max_minutes * 60)):\n"}
+,{"stream_name":"stdout","time":191.169435557,"data":"                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":191.16944011,"data":"  File \"/kaggle/working/job/experiments/videoufo_probe.py\", line 52, in stream_clips\n"}
+,{"stream_name":"stdout","time":191.169444676,"data":"    data = tf.extractfile(m).read()\n"}
+,{"stream_name":"stdout","time":191.169449074,"data":"  File \"/usr/lib/python3.13/tarfile.py\", line 722, in read\n"}
+,{"stream_name":"stdout","time":191.169453541,"data":"    b = self.fileobj.read(length)\n"}
+,{"stream_name":"stdout","time":191.169458,"data":"  File \"/usr/lib/python3.13/tarfile.py\", line 555, in read\n"}
+,{"stream_name":"stdout","time":191.169462628,"data":"    buf = self._read(size)\n"}
+,{"stream_name":"stdout","time":191.169479873,"data":"  File \"/usr/lib/python3.13/tarfile.py\", line 563, in _read\n"}
+,{"stream_name":"stdout","time":191.16948502,"data":"    return self.__read(size)\n"}
+,{"stream_name":"stdout","time":191.169489503,"data":"           ~~~~~~~~~~~^^^^^^\n"}
+,{"stream_name":"stdout","time":191.169510764,"data":"  File \"/usr/lib/python3.13/tarfile.py\", line 593, in __read\n"}
+,{"stream_name":"stdout","time":191.169514804,"data":"    buf = self.fileobj.read(self.bufsize)\n"}
+,{"stream_name":"stdout","time":191.169518174,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/response.py\", line 1134, in read\n"}
+,{"stream_name":"stdout","time":191.16952187,"data":"    data = self._raw_read(amt)\n"}
+,{"stream_name":"stdout","time":191.16952509,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/response.py\", line 1045, in _raw_read\n"}
+,{"stream_name":"stdout","time":191.169528625,"data":"    with self._error_catcher():\n"}
+,{"stream_name":"stdout","time":191.169531962,"data":"         ~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stdout","time":191.169535394,"data":"  File \"/usr/lib/python3.13/contextlib.py\", line 162, in __exit__\n"}
+,{"stream_name":"stdout","time":191.169538928,"data":"    self.gen.throw(value)\n"}
+,{"stream_name":"stdout","time":191.169542991,"data":"    ~~~~~~~~~~~~~~^^^^^^^\n"}
+,{"stream_name":"stdout","time":191.169546853,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/response.py\", line 949, in _error_catcher\n"}
+,{"stream_name":"stdout","time":191.169550969,"data":"    raise ProtocolError(arg, e) from e\n"}
+,{"stream_name":"stdout","time":191.169554871,"data":"urllib3.exceptions.ProtocolError: ('Connection broken: IncompleteRead(101430278 bytes read, 4239531002 more expected)', IncompleteRead(101430278 bytes read, 4239531002 more expected))\n"}
+,{"stream_name":"stderr","time":194.555579936,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":194.555620213,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":194.929240192,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":194.92927811,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":195.868526496,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":197.208684606,"data":"[NbConvertApp] Writing 306385 bytes to __results__.html\n"}
+]
