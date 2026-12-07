@@ -1,10 +1,10 @@
 {
-  "run_id": "20261207-102532-agent-video-ae-h",
-  "kernel": "agent-video-ae-h",
-  "script": "experiments/video_ae.py",
-  "gpu": true,
+  "run_id": "20261207-140726-agent-ufo-labels2",
+  "kernel": "agent-ufo-labels2",
+  "script": "experiments/ufo_labels.py",
+  "gpu": false,
   "status": "complete",
-  "output_dir": "results/20261207-102532-agent-video-ae-h",
+  "output_dir": "results/20261207-140726-agent-ufo-labels2",
   "note": "",
-  "duration_min": 64.7
+  "duration_min": 3.2
 }
