@@ -1,3 +1,8 @@
-Koşu: `20261207-102341-agent-ufo-labels`, durum: `complete`, süre: 3.2 dk
+Koşu: `20261207-102532-agent-video-ae-h`, durum: `complete`, süre: 64.7 dk
 
-Bu koşuda metrics.json yok (hata ya da erken durma).
+# Son koşu
+
+| koşu | kol | FD (R9) | FD (cetvel) | sınıf doğr. (cetvel) | keskinlik |
+|---|---|---|---|---|---|
+
+FD düşük = daha iyi. Rakamlar metrics.json dosyalarından olduğu gibi alınmıştır.
