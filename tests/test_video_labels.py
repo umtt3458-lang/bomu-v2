@@ -18,3 +18,15 @@ def test_table_and_topics(tmp_path):
     assert len(tab) == 10 and tab["v.1"]["topic"] == "tree"
     cls, topics = L.topic_classes([f"VideoUFO/v.{i}.mp4" for i in range(10)] + ["zzz.mp4"], tab, top_k=5, min_clips=3)
     assert sorted(topics) == ["dog", "tree"] and cls[-1] == -1 and cls[0] == topics.index("dog")
+
+
+def test_load_names_and_csv(tmp_path):
+    (tmp_path / "a").mkdir()
+    (tmp_path / "a" / "ufo_2.json").write_text(json.dumps(["VideoUFO/v.0.mp4", "VideoUFO/v.1.mp4"]))
+    (tmp_path / "b").mkdir()
+    (tmp_path / "b" / "ufo_1.json").write_text(json.dumps(["VideoUFO/v.2.mp4"]))
+    assert L.load_names(tmp_path) == ["VideoUFO/v.0.mp4", "VideoUFO/v.1.mp4", "VideoUFO/v.2.mp4"]
+    csv = tmp_path / "t.csv"
+    csv.write_text("ID,Topic,Other\nv.0,dog,x\nv.1,tree,y\nzz,cat,w\n")
+    tab = L.topic_table_from_csv(str(csv), ["v.0", "v.1", "v.2"])
+    assert tab == {"v.0": {"topic": "dog"}, "v.1": {"topic": "tree"}}

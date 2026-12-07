@@ -38,3 +38,17 @@ def test_ae_then_latent_diffusion_smoke(tmp_path):
     m2 = json.loads((o2 / "metrics.json").read_text(encoding="utf-8"))
     assert "flicker" in m2["summary"] and "mean_change" in m2["ae_ceiling"]
     assert (o2 / "samples_eval1.gif").is_file() and (o2 / "strips_ae_ceiling.png").is_file()
+
+
+def test_latent_topic_conditioning_smoke(tmp_path):
+    arr = (np.random.rand(24, 4, 32, 32, 3) * 255).astype(np.uint8)
+    np.save(tmp_path / "ufo_24.npy", arr)
+    (tmp_path / "ufo_24.json").write_text(json.dumps([f"VideoUFO/v.{i}.mp4" for i in range(24)]), encoding="utf-8")
+    csv = tmp_path / "t.csv"
+    csv.write_text("ID,Topic\n" + "".join(f"v.{i},{'a' if i % 2 else 'b'}\n" for i in range(24)), encoding="utf-8")
+    o1, o2 = tmp_path / "ae", tmp_path / "lat"
+    assert ae_main(["--smoke", "--real-dir", str(tmp_path), "--out", str(o1)]) == 0
+    assert latent_main(["--smoke", "--tconv", "--ae-file", str(o1 / "ae_video.pt"), "--real-dir", str(tmp_path), "--out", str(o2),
+                        "--topic-cond", "2", "--topic-min", "3", "--csv", str(csv)]) == 0
+    assert sorted(json.loads((o2 / "topics.json").read_text(encoding="utf-8"))) == ["a", "b"]
+    assert (o2 / "samples_eval1.gif").is_file()

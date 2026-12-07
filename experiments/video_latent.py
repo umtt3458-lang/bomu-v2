@@ -42,6 +42,10 @@ def parse_args(argv=None):
     ap.add_argument("--sample-steps", type=int, default=25)
     ap.add_argument("--n-eval", type=int, default=16)
     ap.add_argument("--out", default="out_video_latent")
+    ap.add_argument("--topic-cond", type=int, default=0, help=">0: en sık N konuya göre koşullu eğitim (UFO Topic), 0=koşulsuz")
+    ap.add_argument("--topic-min", type=int, default=50)
+    ap.add_argument("--cfg", type=float, default=3.0)
+    ap.add_argument("--csv", default="https://huggingface.co/datasets/WenhaoWang/VideoUFO/resolve/main/VideoUFO.csv")
     ap.add_argument("--smoke", action="store_true")
     return ap.parse_args(argv)
 
@@ -57,14 +61,27 @@ def encode_all(ae, x, mu, sd, dev, chunk=16):
 
 
 @torch.no_grad()
-def generate(ev, ae, a, dev, shape, mu, sd, n, chunk=4):
+def generate(ev, ae, a, dev, shape, mu, sd, n, chunk=4, n_topics=0):
+    """n_topics>0: i. örnek konu (i % n_topics) ile üretilir, CFG ağırlığı a.cfg; yoksa koşulsuz."""
     gen = torch.Generator(device=dev).manual_seed(7)
     vids = []
+    model = ev
+    if n_topics:
+        class _Cfg(nn.Module):
+            def __init__(s):
+                super().__init__()
+                s.m = ev
+
+            def forward(s, x, t, c):
+                cond = s.m(x, t, c)
+                un = s.m(x, t, torch.full_like(c, n_topics))
+                return un + a.cfg * (cond - un)
+        model = _Cfg()
     for i in range(0, n, chunk):
         k = min(chunk, n - i)
+        c = (torch.arange(i, i + k, device=dev) % n_topics) if n_topics else torch.full((k,), NULL, device=dev)
         with autocast_ctx(dev.type, "fp16"):
-            z = sample_heun(ev, (k, *shape), steps=a.sample_steps, cond=torch.full((k,), NULL, device=dev),
-                            device=str(dev), generator=gen)
+            z = sample_heun(model, (k, *shape), steps=a.sample_steps, cond=c, device=str(dev), generator=gen)
             vids.append(ae.decode(z.float() * sd + mu).float().clamp(-1, 1))
     return torch.cat(vids)
 
@@ -90,14 +107,31 @@ def main(argv=None):
     mu = blob["mu"].view(1, 1, -1, 1, 1).to(dev)
     sd = blob["sd"].view(1, 1, -1, 1, 1).to(dev)
     train, held = load_real_clips(a.real_dir, cfg["frames"], cfg["size"], dev)
+    K, cls_all, topics = 0, None, []
+    if a.topic_cond > 0:
+        from src.video.labels import load_names, topic_classes, topic_table_from_csv
+        names = load_names(a.real_dir)
+        n_total = len(train) + len(held)
+        if len(names) != n_total:
+            raise SystemExit(f"klip adı sayısı ({len(names)}) klip sayısıyla ({n_total}) eşleşmiyor; yalnızca ufo_* verisiyle kullanılır")
+        from src.video.labels import member_id
+        tab = topic_table_from_csv(a.csv, {member_id(n) for n in names})
+        cls, topics = topic_classes(names[:len(train)], tab, top_k=a.topic_cond, min_clips=a.topic_min)
+        K = len(topics)
+        if K == 0:
+            raise SystemExit("hiç konu seçilemedi (topic-min çok yüksek ya da eşleşme yok)")
+        cls_all = torch.tensor([K if c < 0 else c for c in cls], device=dev)   # seçilmeyen konu = koşulsuz sınıf K
+        (out / "topics.json").write_text(json.dumps(topics, ensure_ascii=False), encoding="utf-8")
+        print(f"konu koşullu: {K} konu {topics[:10]}, etiketli klip {int((cls_all < K).sum())}/{len(cls_all)}", flush=True)
     z_all = encode_all(ae, train, mu, sd, dev)
     shape = tuple(z_all.shape[1:])
     print(f"klipler {len(train)}, gizli şekil {shape}, AE: {src}", flush=True)
     with torch.no_grad(), autocast_ctx(dev.type, "fp16"):
         ceiling = ae(held[:8].to(dev)).float().clamp(-1, 1)
     m = {"config": vars(a), "ae": cfg, "real_clips": temporal_stats(held), "ae_ceiling": temporal_stats(ceiling), "curve": []}
-    model = VideoUNet(base=a.base, attn=a.attn, tconv=a.tconv, io_ch=shape[1]).to(dev)
-    ev = VideoUNet(base=a.base, attn=a.attn, tconv=a.tconv, io_ch=shape[1]).to(dev).eval()
+    nc = (K + 1) if K else NULL + 1
+    model = VideoUNet(base=a.base, attn=a.attn, tconv=a.tconv, io_ch=shape[1], n_classes=nc).to(dev)
+    ev = VideoUNet(base=a.base, attn=a.attn, tconv=a.tconv, io_ch=shape[1], n_classes=nc).to(dev).eval()
     ema = EMA(model, decay=0.999)
     opt = torch.optim.AdamW(model.parameters(), lr=a.lr)
     scaler = torch.amp.GradScaler("cuda", enabled=dev.type == "cuda")
@@ -114,7 +148,10 @@ def main(argv=None):
         tv = t.view(-1, 1, 1, 1, 1)
         x0 = torch.randn_like(x1)
         xt = (1 - tv) * x0 + tv * x1
-        d = torch.full((len(x1),), NULL, device=dev)
+        if K:
+            d = torch.where(torch.rand(len(x1), device=dev) < 0.1, torch.full_like(idx, K), cls_all[idx])   # %10 koşulsuz (CFG için)
+        else:
+            d = torch.full((len(x1),), NULL, device=dev)
         progress = min(1.0, (trained + time.time() - tick) / budget)
         if step < 300:
             for pg in opt.param_groups:
@@ -142,7 +179,7 @@ def main(argv=None):
             trained += time.time() - tick
             marks.pop(0)
             ema.copy_to(ev)
-            vid = generate(ev, ae, a, dev, shape, mu, sd, a.n_eval)
+            vid = generate(ev, ae, a, dev, shape, mu, sd, a.n_eval, n_topics=K)
             r = temporal_stats(vid)
             r.update(step=step, train_minutes=trained / 60, loss=float(loss))
             m["curve"].append(r)

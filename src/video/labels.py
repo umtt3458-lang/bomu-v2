@@ -33,3 +33,29 @@ def topic_classes(names, table, top_k=20, min_clips=50):
     common = [t for t, c in Counter(t for t in topics if t).most_common(top_k) if c >= min_clips]
     idx = {t: i for i, t in enumerate(common)}
     return [idx.get(t, -1) for t in topics], common
+
+
+def load_names(root):
+    """ufo_*.json (tar üye adları) dosyalarını load_real_clips'in npy sırasıyla aynı sırada birleştirir."""
+    names = []
+    for f in sorted(Path(root).glob("**/ufo_*.json")):
+        names += json.loads(f.read_text(encoding="utf-8"))
+    return names
+
+
+def topic_table_from_csv(src, ids, chunk=100000):
+    """VideoUFO.csv'den (URL ya da yol) yalnızca istenen id'lerin konusunu akıtarak okur -> {id: {"topic": ...}}."""
+    import pandas as pd
+    ids = set(ids)
+    out = {}
+    stream = src
+    if str(src).startswith("http"):
+        import requests
+        resp = requests.get(src, stream=True, timeout=300)
+        resp.raise_for_status()
+        stream = resp.raw
+    for df in pd.read_csv(stream, usecols=["ID", "Topic"], chunksize=chunk):
+        for i, t in zip(df["ID"], df["Topic"]):
+            if i in ids:
+                out[i] = {"topic": t}
+    return out
