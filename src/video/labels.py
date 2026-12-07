@@ -1,0 +1,35 @@
+"""UFO etiket tablosu <-> klip eşleştirme: tar üye adı -> id -> konu/kavramlar; sınıf-koşullu eğitim için konu indeksi."""
+import gzip
+import json
+from collections import Counter
+from pathlib import Path
+
+
+def member_id(name):
+    """'VideoUFO/abc.12.mp4' ya da 'abc.12.mp4' -> 'abc.12'."""
+    base = Path(name).name
+    return base.rsplit(".", 1)[0] if "." in base and base.lower().rsplit(".", 1)[1] in ("mp4", "avi", "mkv", "webm", "mov") else base
+
+
+def load_table(root):
+    """root altındaki labels_*.parquet / labels_*.jsonl.gz -> {id: {topic, brief, concepts, dyn}}."""
+    out = {}
+    for f in sorted(Path(root).glob("**/labels_*")):
+        if f.suffix == ".parquet":
+            import pandas as pd
+            recs = pd.read_parquet(f).to_dict("records")
+        else:
+            with gzip.open(f, "rt", encoding="utf-8") as h:
+                recs = [json.loads(line) for line in h]
+        for r in recs:
+            out[r["id"]] = {"topic": r.get("topic", ""), "brief": r.get("brief", ""), "concepts": list(r.get("concepts") or []),
+                            "dyn": r.get("Dynamic Degree")}
+    return out
+
+
+def topic_classes(names, table, top_k=20, min_clips=50):
+    """Klip adlarından en sık top_k konuyu seç. Dönüş: (cls (len(names),) indeks ya da -1, konu listesi). Eşleşmeyen/seçilmeyen = -1."""
+    topics = [table.get(member_id(n), {}).get("topic") for n in names]
+    common = [t for t, c in Counter(t for t in topics if t).most_common(top_k) if c >= min_clips]
+    idx = {t: i for i, t in enumerate(common)}
+    return [idx.get(t, -1) for t in topics], common
