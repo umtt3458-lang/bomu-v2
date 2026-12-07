@@ -405,16 +405,6 @@
    "account": 4
   },
   {
-   "request": "RUN_VIDEO_LATENT_H.json",
-   "status": "failed",
-   "after": [
-    "RUN_VIDEO_AE_H.json",
-    "RUN_UFO_H.json"
-   ],
-   "account": 4,
-   "note": "timeout"
-  },
-  {
    "request": "RUN_UFO_LABELS.json",
    "status": "done",
    "account": 4
@@ -423,6 +413,22 @@
    "request": "RUN_UFO_LABELS2.json",
    "status": "done",
    "account": 4
+  },
+  {
+   "request": "RUN_VIDEO_LATENT_H2.json",
+   "status": "pending",
+   "after": [
+    "RUN_VIDEO_AE_H.json",
+    "RUN_UFO_H.json"
+   ]
+  },
+  {
+   "request": "RUN_VIDEO_LATENT_H3.json",
+   "status": "pending",
+   "after": [
+    "RUN_VIDEO_AE_H.json",
+    "RUN_UFO_H.json"
+   ]
   }
  ],
  "accounts": [
