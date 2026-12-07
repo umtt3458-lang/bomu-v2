@@ -393,8 +393,9 @@
   },
   {
    "request": "RUN_UFO_H.json",
-   "status": "fixing",
-   "account": 4
+   "status": "failed",
+   "account": 4,
+   "note": "code_error"
   },
   {
    "request": "RUN_VIDEO_AE_H.json",
