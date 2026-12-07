@@ -55,6 +55,9 @@ def main(argv=None):
     ap.add_argument("--out", default="out_ufo_labels")
     ap.add_argument("--max-rows", type=int, default=0)
     ap.add_argument("--chunk", type=int, default=50000)
+    ap.add_argument("--max-df", type=float, default=0.12, help="bundan çok klipte geçen sözcük dolgu sayılır, atılır")
+    ap.add_argument("--min-count", type=int, default=5)
+    ap.add_argument("--shard-rows", type=int, default=150000, help="parça başına satır (dosya <50 MB kalsın)")
     a = ap.parse_args(argv)
     import pandas as pd
     out = Path(a.out)
@@ -72,17 +75,25 @@ def main(argv=None):
         print(f"{n} satır", flush=True)
         if a.max_rows and n >= a.max_rows:
             break
+    keep = {w for w, c in vocab.items() if a.min_count <= c <= a.max_df * max(1, len(rows))}   # dolgu ve çok nadir sözcükleri at
+    for r in rows:
+        r["concepts"] = [w for w in r["concepts"] if w in keep]
+    vocab = Counter({w: c for w, c in vocab.items() if w in keep})
+    fmt, parts = "parquet", 0
     try:
-        pd.DataFrame(rows).to_parquet(out / "labels.parquet", compression="zstd")
-        fmt = "parquet"
-    except Exception as exc:  # noqa: BLE001 - pyarrow yoksa jsonl.gz
+        for i in range(0, len(rows), a.shard_rows):
+            pd.DataFrame(rows[i:i + a.shard_rows]).to_parquet(out / f"labels_{parts:03d}.parquet", compression="zstd")
+            parts += 1
+    except Exception as exc:  # noqa: BLE001 - pyarrow yoksa jsonl.gz parçaları
         print("parquet yazılamadı:", type(exc).__name__)
-        with gzip.open(out / "labels.jsonl.gz", "wt", encoding="utf-8") as f:
-            for r in rows:
-                f.write(json.dumps(r, ensure_ascii=False) + "\n")
-        fmt = "jsonl.gz"
+        fmt, parts = "jsonl.gz", 0
+        for i in range(0, len(rows), a.shard_rows):
+            with gzip.open(out / f"labels_{parts:03d}.jsonl.gz", "wt", encoding="utf-8") as f:
+                for r in rows[i:i + a.shard_rows]:
+                    f.write(json.dumps(r, ensure_ascii=False) + "\n")
+            parts += 1
     (out / "vocab.json").write_text(json.dumps(dict(vocab.most_common(20000)), ensure_ascii=False), encoding="utf-8")
-    meta = {"satir": len(rows), "format": fmt, "sozluk": len(vocab), "en_sik": vocab.most_common(30),
+    meta = {"satir": len(rows), "format": fmt, "parca": parts, "sozluk": len(vocab), "en_sik": vocab.most_common(30),
             "kaynak": "WenhaoWang/VideoUFO (CC BY 4.0)"}
     (out / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(meta, ensure_ascii=False)[:600])

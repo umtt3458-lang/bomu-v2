@@ -1,0 +1,13 @@
+{
+ "script": "experiments/ufo_labels.py",
+ "args": [
+  "--out",
+  "/kaggle/working/results/ufo_labels2"
+ ],
+ "gpu": false,
+ "internet": true,
+ "timeout_minutes": 90,
+ "extra_files": [],
+ "slug": "agent-ufo-labels2",
+ "note": "etiket tablosu v2: dolgu temiz, <50MB parcalar"
+}
