@@ -1,10 +1,10 @@
 {
-  "run_id": "20261208-071427-agent-binding-test",
-  "kernel": "agent-binding-test",
+  "run_id": "20261208-130046-agent-binding-test2",
+  "kernel": "agent-binding-test2",
   "script": "experiments/binding_test.py",
   "gpu": true,
-  "status": "timeout",
-  "output_dir": "results/20261208-071427-agent-binding-test",
-  "note": "100 dk üst sınır doldu; Kaggle'da kernel hâlâ çalışıyor olabilir",
-  "duration_min": 100.9
+  "status": "error",
+  "output_dir": "results/20261208-130046-agent-binding-test2",
+  "note": " | 50MB üstü silindi: cifar-10-python.tar.gz",
+  "duration_min": 30.4
 }
