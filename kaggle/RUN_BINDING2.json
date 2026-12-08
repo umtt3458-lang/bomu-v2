@@ -1,0 +1,31 @@
+{
+ "script": "experiments/binding_test.py",
+ "args": [
+  "--out",
+  "/kaggle/working/results/binding",
+  "--train-min",
+  "18",
+  "--n-eval",
+  "1000"
+ ],
+ "gpu": true,
+ "internet": true,
+ "timeout_minutes": 100,
+ "extra_files": [
+  "src/diffusion/__init__.py",
+  "src/diffusion/fewstep.py",
+  "src/diffusion/flow.py",
+  "src/diffusion/memory.py",
+  "src/diffusion/model.py",
+  "src/diffusion/model_xattn.py",
+  "src/diffusion/quant.py",
+  "src/diffusion/train_utils.py",
+  "src/understand/__init__.py",
+  "src/understand/common.py",
+  "src/understand/features_math.py",
+  "src/understand/patch_dict.py",
+  "src/understand/probe.py"
+ ],
+ "slug": "agent-binding-test2",
+ "note": "kavram baglama: iki nesne sol/sag, torba vs konum-etiketli token"
+}
