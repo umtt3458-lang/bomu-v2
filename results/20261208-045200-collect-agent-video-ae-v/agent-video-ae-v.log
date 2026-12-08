@@ -1,0 +1,71 @@
+[{"stream_name":"stdout","time":53.608414546,"data":"klipler: eğitim 32810, bekletilen 100\n"}
+,{"stream_name":"stdout","time":53.69750435,"data":"parametre: 7680683\n"}
+,{"stream_name":"stdout","time":63.046204094,"data":"/kaggle/working/job/src/video/ae.py:54: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stdout","time":63.046244424,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stdout","time":63.046248693,"data":"  return l1 + 0.5 * (gx + gy) + gt, {\"l1\": float(l1), \"grad\": float(gx + gy) / 2, \"temporal\": float(gt)}\n"}
+,{"stream_name":"stdout","time":119.575107079,"data":"adım 200 kayıp 0.4288 {'l1': 0.24470588564872742, 'grad': 0.10548877716064453, 'temporal': 0.07858885824680328} dk 1.0\n"}
+,{"stream_name":"stdout","time":177.91217629,"data":"adım 400 kayıp 0.2574 {'l1': 0.141680046916008, 'grad': 0.0653465986251831, 'temporal': 0.05034458637237549} dk 2.0\n"}
+,{"stream_name":"stdout","time":235.740445945,"data":"adım 600 kayıp 0.2578 {'l1': 0.12066656351089478, 'grad': 0.09380123019218445, 'temporal': 0.04335054010152817} dk 2.9\n"}
+,{"stream_name":"stdout","time":293.657941389,"data":"adım 800 kayıp 0.2694 {'l1': 0.13713225722312927, 'grad': 0.06512021273374557, 'temporal': 0.06715982407331467} dk 3.9\n"}
+,{"stream_name":"stdout","time":351.694762253,"data":"adım 1000 kayıp 0.2478 {'l1': 0.12432391941547394, 'grad': 0.08235730230808258, 'temporal': 0.04113757982850075} dk 4.9\n"}
+,{"stream_name":"stdout","time":409.585842461,"data":"adım 1200 kayıp 0.2546 {'l1': 0.14377376437187195, 'grad': 0.06329710781574249, 'temporal': 0.047525323927402496} dk 5.8\n"}
+,{"stream_name":"stdout","time":467.548605939,"data":"adım 1400 kayıp 0.3317 {'l1': 0.13612285256385803, 'grad': 0.10052906721830368, 'temporal': 0.0950196161866188} dk 6.8\n"}
+,{"stream_name":"stdout","time":525.578891106,"data":"adım 1600 kayıp 0.2216 {'l1': 0.11523561179637909, 'grad': 0.07099144905805588, 'temporal': 0.03539799153804779} dk 7.8\n"}
+,{"stream_name":"stdout","time":583.648352456,"data":"adım 1800 kayıp 0.1832 {'l1': 0.09420539438724518, 'grad': 0.0602874755859375, 'temporal': 0.028731701895594597} dk 8.7\n"}
+,{"stream_name":"stdout","time":641.744695296,"data":"adım 2000 kayıp 0.1929 {'l1': 0.08696379512548447, 'grad': 0.05904088541865349, 'temporal': 0.04691150039434433} dk 9.7\n"}
+,{"stream_name":"stdout","time":699.828678329,"data":"adım 2200 kayıp 0.1958 {'l1': 0.10845640301704407, 'grad': 0.0626184344291687, 'temporal': 0.024735869839787483} dk 10.7\n"}
+,{"stream_name":"stdout","time":757.876114934,"data":"adım 2400 kayıp 0.1966 {'l1': 0.07697653025388718, 'grad': 0.06209373474121094, 'temporal': 0.05757788568735123} dk 11.6\n"}
+,{"stream_name":"stdout","time":815.907771755,"data":"adım 2600 kayıp 0.1910 {'l1': 0.07578602433204651, 'grad': 0.06649963557720184, 'temporal': 0.048676103353500366} dk 12.6\n"}
+,{"stream_name":"stdout","time":873.919975487,"data":"adım 2800 kayıp 0.1709 {'l1': 0.0679013580083847, 'grad': 0.06498275697231293, 'temporal': 0.03805242478847504} dk 13.6\n"}
+,{"stream_name":"stdout","time":931.926355988,"data":"adım 3000 kayıp 0.1062 {'l1': 0.04535995051264763, 'grad': 0.03673133999109268, 'temporal': 0.024158600717782974} dk 14.5\n"}
+,{"stream_name":"stdout","time":960.531119762,"data":"DEĞERLENDİRME {'psnr': 25.524227142333984, 'step': 3094, 'train_minutes': 15.002835472424826, 'l1': 0.06513756513595581, 'grad': 0.049508675932884216, 'temporal': 0.03402230143547058, 'recon_motion': 0.046391136944293976, 'real_motion': 0.06099996715784073}\n"}
+,{"stream_name":"stdout","time":991.220146783,"data":"adım 3200 kayıp 0.1999 {'l1': 0.07663249224424362, 'grad': 0.06377331912517548, 'temporal': 0.059520069509744644} dk 15.5\n"}
+,{"stream_name":"stdout","time":1049.206755713,"data":"adım 3400 kayıp 0.1539 {'l1': 0.06674139946699142, 'grad': 0.062381960451602936, 'temporal': 0.024778159335255623} dk 16.5\n"}
+,{"stream_name":"stdout","time":1107.177465498,"data":"adım 3600 kayıp 0.1555 {'l1': 0.06062765419483185, 'grad': 0.05872781574726105, 'temporal': 0.03616185486316681} dk 17.4\n"}
+,{"stream_name":"stdout","time":1165.175345411,"data":"adım 3800 kayıp 0.2137 {'l1': 0.08414073288440704, 'grad': 0.08057612180709839, 'temporal': 0.04901641979813576} dk 18.4\n"}
+,{"stream_name":"stdout","time":1223.217109816,"data":"adım 4000 kayıp 0.1387 {'l1': 0.058224599808454514, 'grad': 0.04294617846608162, 'temporal': 0.03757307305932045} dk 19.4\n"}
+,{"stream_name":"stdout","time":1281.233997042,"data":"adım 4200 kayıp 0.1679 {'l1': 0.06646966189146042, 'grad': 0.06034378707408905, 'temporal': 0.041082099080085754} dk 20.3\n"}
+,{"stream_name":"stdout","time":1339.221853169,"data":"adım 4400 kayıp 0.1484 {'l1': 0.05691393464803696, 'grad': 0.05909121781587601, 'temporal': 0.03238438442349434} dk 21.3\n"}
+,{"stream_name":"stdout","time":1397.250413831,"data":"adım 4600 kayıp 0.1428 {'l1': 0.051679324358701706, 'grad': 0.05523046851158142, 'temporal': 0.035890694707632065} dk 22.3\n"}
+,{"stream_name":"stdout","time":1455.248503106,"data":"adım 4800 kayıp 0.1758 {'l1': 0.06121697649359703, 'grad': 0.057534486055374146, 'temporal': 0.057023949921131134} dk 23.2\n"}
+,{"stream_name":"stdout","time":1513.284274646,"data":"adım 5000 kayıp 0.1989 {'l1': 0.07409772276878357, 'grad': 0.08003073930740356, 'temporal': 0.04473167657852173} dk 24.2\n"}
+,{"stream_name":"stdout","time":1571.317241802,"data":"adım 5200 kayıp 0.1563 {'l1': 0.06829062104225159, 'grad': 0.06171765923500061, 'temporal': 0.026318000629544258} dk 25.2\n"}
+,{"stream_name":"stdout","time":1629.34449565,"data":"adım 5400 kayıp 0.1336 {'l1': 0.04994314908981323, 'grad': 0.051423579454422, 'temporal': 0.03221922367811203} dk 26.1\n"}
+,{"stream_name":"stdout","time":1687.380534438,"data":"adım 5600 kayıp 0.1690 {'l1': 0.05773204565048218, 'grad': 0.06358104199171066, 'temporal': 0.04764754697680473} dk 27.1\n"}
+,{"stream_name":"stdout","time":1745.411549967,"data":"adım 5800 kayıp 0.1337 {'l1': 0.05941189080476761, 'grad': 0.05719003453850746, 'temporal': 0.017059797421097755} dk 28.1\n"}
+,{"stream_name":"stdout","time":1803.471215504,"data":"adım 6000 kayıp 0.1811 {'l1': 0.07063676416873932, 'grad': 0.0786905288696289, 'temporal': 0.03179921954870224} dk 29.1\n"}
+,{"stream_name":"stdout","time":1861.570916321,"data":"DEĞERLENDİRME {'psnr': 27.379465103149414, 'step': 6196, 'train_minutes': 30.000187917550406, 'l1': 0.05731355771422386, 'grad': 0.05609750375151634, 'temporal': 0.028199026361107826, 'recon_motion': 0.051800262182950974, 'real_motion': 0.06099996715784073}\n"}
+,{"stream_name":"stdout","time":1862.722422703,"data":"adım 6200 kayıp 0.1532 {'l1': 0.05441821739077568, 'grad': 0.056470781564712524, 'temporal': 0.042320020496845245} dk 30.0\n"}
+,{"stream_name":"stdout","time":1920.747804752,"data":"adım 6400 kayıp 0.1341 {'l1': 0.050791800022125244, 'grad': 0.048512041568756104, 'temporal': 0.0348391979932785} dk 31.0\n"}
+,{"stream_name":"stdout","time":1978.78231769,"data":"adım 6600 kayıp 0.1572 {'l1': 0.0625900998711586, 'grad': 0.06646807491779327, 'temporal': 0.02815958671271801} dk 32.0\n"}
+,{"stream_name":"stdout","time":2036.823598975,"data":"adım 6800 kayıp 0.1901 {'l1': 0.06725402176380157, 'grad': 0.07403172552585602, 'temporal': 0.048855289816856384} dk 32.9\n"}
+,{"stream_name":"stdout","time":2094.848635076,"data":"adım 7000 kayıp 0.1361 {'l1': 0.0529983751475811, 'grad': 0.05233762413263321, 'temporal': 0.030775992199778557} dk 33.9\n"}
+,{"stream_name":"stdout","time":2152.893805845,"data":"adım 7200 kayıp 0.1520 {'l1': 0.05740804597735405, 'grad': 0.06006865203380585, 'temporal': 0.03452345356345177} dk 34.9\n"}
+,{"stream_name":"stdout","time":2210.916012086,"data":"adım 7400 kayıp 0.1737 {'l1': 0.061521440744400024, 'grad': 0.059239551424980164, 'temporal': 0.05293980985879898} dk 35.8\n"}
+,{"stream_name":"stdout","time":2268.907792032,"data":"adım 7600 kayıp 0.1433 {'l1': 0.04856639355421066, 'grad': 0.05105143040418625, 'temporal': 0.04370354115962982} dk 36.8\n"}
+,{"stream_name":"stdout","time":2326.917188646,"data":"adım 7800 kayıp 0.1439 {'l1': 0.052565619349479675, 'grad': 0.05708057060837746, 'temporal': 0.03427472710609436} dk 37.8\n"}
+,{"stream_name":"stdout","time":2384.950734366,"data":"adım 8000 kayıp 0.1453 {'l1': 0.05105217546224594, 'grad': 0.05860264226794243, 'temporal': 0.0356876477599144} dk 38.7\n"}
+,{"stream_name":"stdout","time":2442.988193742,"data":"adım 8200 kayıp 0.0857 {'l1': 0.03408674895763397, 'grad': 0.03621688485145569, 'temporal': 0.015357152558863163} dk 39.7\n"}
+,{"stream_name":"stdout","time":2501.005212427,"data":"adım 8400 kayıp 0.1394 {'l1': 0.046291690319776535, 'grad': 0.05447578430175781, 'temporal': 0.03865445405244827} dk 40.7\n"}
+,{"stream_name":"stdout","time":2559.060252746,"data":"adım 8600 kayıp 0.1477 {'l1': 0.05620257183909416, 'grad': 0.06129657104611397, 'temporal': 0.03020413964986801} dk 41.6\n"}
+,{"stream_name":"stdout","time":2617.130703498,"data":"adım 8800 kayıp 0.1396 {'l1': 0.05172159895300865, 'grad': 0.05643392354249954, 'temporal': 0.031434278935194016} dk 42.6\n"}
+,{"stream_name":"stdout","time":2675.186496892,"data":"adım 9000 kayıp 0.1449 {'l1': 0.04791834577918053, 'grad': 0.053591493517160416, 'temporal': 0.04336030036211014} dk 43.6\n"}
+,{"stream_name":"stdout","time":2733.218473819,"data":"adım 9200 kayıp 0.1858 {'l1': 0.06146954745054245, 'grad': 0.06974011659622192, 'temporal': 0.05459235608577728} dk 44.5\n"}
+,{"stream_name":"stdout","time":2762.86474374,"data":"DEĞERLENDİRME {'psnr': 28.413496017456055, 'step': 9298, 'train_minutes': 45.00178043047587, 'l1': 0.03632177412509918, 'grad': 0.043032266199588776, 'temporal': 0.019224107265472412, 'recon_motion': 0.051261622458696365, 'real_motion': 0.06099996715784073}\n"}
+,{"stream_name":"stdout","time":2764.403187836,"data":"{\n"}
+,{"stream_name":"stdout","time":2764.403230327,"data":" \"psnr\": 28.413496017456055,\n"}
+,{"stream_name":"stdout","time":2764.403235758,"data":" \"step\": 9298,\n"}
+,{"stream_name":"stdout","time":2764.40323999,"data":" \"train_minutes\": 45.00178043047587,\n"}
+,{"stream_name":"stdout","time":2764.403244875,"data":" \"l1\": 0.03632177412509918,\n"}
+,{"stream_name":"stdout","time":2764.403250097,"data":" \"grad\": 0.043032266199588776,\n"}
+,{"stream_name":"stdout","time":2764.40325508,"data":" \"temporal\": 0.019224107265472412,\n"}
+,{"stream_name":"stdout","time":2764.403260025,"data":" \"recon_motion\": 0.051261622458696365,\n"}
+,{"stream_name":"stdout","time":2764.403264808,"data":" \"real_motion\": 0.06099996715784073\n"}
+,{"stream_name":"stdout","time":2764.403269047,"data":"}\n"}
+,{"stream_name":"stderr","time":2771.592677783,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2771.592724767,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2771.868692961,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2771.868722003,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2772.733163658,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2773.70489021,"data":"[NbConvertApp] Writing 428557 bytes to __results__.html\n"}
+]
