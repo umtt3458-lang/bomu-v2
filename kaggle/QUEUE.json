@@ -453,6 +453,10 @@
    ],
    "account": 4,
    "note": "push_failed"
+  },
+  {
+   "request": "RUN_BINDING.json",
+   "status": "pending"
   }
  ],
  "accounts": [
