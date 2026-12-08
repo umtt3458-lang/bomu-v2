@@ -1,10 +1,10 @@
 {
-  "run_id": "20261207-200721-agent-video-latent-h2",
-  "kernel": "agent-video-latent-h2",
-  "script": "experiments/video_latent.py",
+  "run_id": "20261208-071427-agent-binding-test",
+  "kernel": "agent-binding-test",
+  "script": "experiments/binding_test.py",
   "gpu": true,
   "status": "timeout",
-  "output_dir": "results/20261207-200721-agent-video-latent-h2",
-  "note": "300 dk üst sınır doldu; Kaggle'da kernel hâlâ çalışıyor olabilir",
-  "duration_min": 300.6
+  "output_dir": "results/20261208-071427-agent-binding-test",
+  "note": "100 dk üst sınır doldu; Kaggle'da kernel hâlâ çalışıyor olabilir",
+  "duration_min": 100.9
 }

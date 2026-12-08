@@ -1,3 +1,3 @@
-Koşu: `20261207-200721-agent-video-latent-h2`, durum: `timeout`, süre: 300.6 dk
+Koşu: `20261208-071427-agent-binding-test`, durum: `timeout`, süre: 100.9 dk
 
 Bu koşuda metrics.json yok (hata ya da erken durma).
