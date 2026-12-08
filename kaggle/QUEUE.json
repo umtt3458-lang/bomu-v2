@@ -456,7 +456,8 @@
   },
   {
    "request": "RUN_BINDING.json",
-   "status": "pending"
+   "status": "running",
+   "account": 4
   }
  ],
  "accounts": [
