@@ -23,3 +23,7 @@ def test_bag_vs_bound_tokens():
 def test_smoke(tmp_path):
     assert b.main(["--smoke", "--out", str(tmp_path)]) == 0
     assert (tmp_path / "metrics.json").is_file()
+
+
+def test_real_data_sizes_fit_cifar():
+    assert b.N_TRAIN + b.N_VAL <= 50000   # gerçek veri sınırı; smoke sentetik veriyle bunu yakalayamaz

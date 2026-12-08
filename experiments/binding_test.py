@@ -27,6 +27,7 @@ from src.diffusion.memory import EMA  # noqa: E402
 from src.diffusion.model_xattn import XAttnUNet  # noqa: E402
 from src.understand.common import get_device, load_cifar10, set_seed  # noqa: E402
 
+N_TRAIN, N_VAL = 49000, 1000   # CIFAR-10 eğitim kümesi 50000: toplam bunu aşmamalı
 CLASSES = ["airplane", "automobile", "bird", "cat", "deer", "dog", "frog", "horse", "ship", "truck"]
 
 
@@ -136,7 +137,7 @@ def main(argv=None):
     dev = get_device()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    d = load_cifar10(a.data_root, n_train=49000 if not a.smoke else 600, n_val=1000, n_test=0, seed=0, synthetic=a.smoke)
+    d = load_cifar10(a.data_root, n_train=N_TRAIN if not a.smoke else 600, n_val=N_VAL, n_test=0, seed=0, synthetic=a.smoke)
     x, y = to_pm1(d["x_train"]).to(dev), d["y_train"].long().to(dev)
     clf = classifier(x, y, dev, steps=1500 if not a.smoke else 5)
     if a.smoke:
