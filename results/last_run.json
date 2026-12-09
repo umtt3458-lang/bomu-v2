@@ -1,10 +1,10 @@
 {
-  "run_id": "20261208-182037-agent-binding-test3",
-  "kernel": "agent-binding-test3",
-  "script": "experiments/binding_test.py",
-  "gpu": true,
+  "run_id": "20261209-075920-agent-ufo-x",
+  "kernel": "agent-ufo-x",
+  "script": "experiments/videoufo_probe.py",
+  "gpu": false,
   "status": "complete",
-  "output_dir": "results/20261208-182037-agent-binding-test3",
-  "note": " | 50MB üstü silindi: cifar-10-python.tar.gz",
-  "duration_min": 55.6
+  "output_dir": "results/20261209-075920-agent-ufo-x",
+  "note": " | 50MB üstü silindi: ufo_5485.npy, ufo_5485.npy",
+  "duration_min": 8.4
 }
