@@ -462,8 +462,10 @@
   },
   {
    "request": "RUN_UFO_X.json",
-   "status": "running",
-   "account": 4
+   "status": "pending",
+   "after": [
+    "RUN_UFO_B.json"
+   ]
   },
   {
    "request": "RUN_VIDEO_AE_X.json",
