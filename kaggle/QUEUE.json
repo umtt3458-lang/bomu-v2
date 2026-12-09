@@ -462,7 +462,7 @@
   },
   {
    "request": "RUN_UFO_X.json",
-   "status": "running",
+   "status": "done",
    "after": [
     "RUN_UFO_B.json"
    ],
