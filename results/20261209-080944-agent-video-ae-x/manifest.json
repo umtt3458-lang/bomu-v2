@@ -1,0 +1,44 @@
+{
+ "commit": "c1aff049d710",
+ "request": "RUN_VIDEO_AE_X.json",
+ "slug": "agent-video-ae-x",
+ "script": "experiments/video_ae.py",
+ "args": [
+  "--out",
+  "/kaggle/working/results/video_ae_x",
+  "--size",
+  "128",
+  "--batch",
+  "4",
+  "--train-min",
+  "60",
+  "--evals",
+  "3"
+ ],
+ "inputs": [
+  "agent-ufo-x"
+ ],
+ "python": "3.13.16",
+ "started_utc": "2026-12-09T10:21:59Z",
+ "files": {
+  "experiments/video_ae.py": "a5a976ac7b12c1ef",
+  "experiments/video_toy.py": "53aa4788176ea799",
+  "src/diffusion/__init__.py": "e3b0c44298fc1c14",
+  "src/diffusion/fewstep.py": "b4b51876667397b8",
+  "src/diffusion/flow.py": "76b363111fcd9cbc",
+  "src/diffusion/memory.py": "031331ebc8084423",
+  "src/diffusion/model.py": "d9791e61aaf51ce4",
+  "src/diffusion/quant.py": "64879c959d099130",
+  "src/diffusion/train_utils.py": "1211261c987b763a",
+  "src/understand/__init__.py": "e3b0c44298fc1c14",
+  "src/understand/common.py": "1eb18f4aa3b9605f",
+  "src/understand/features_math.py": "0d1554339e3da8c4",
+  "src/understand/patch_dict.py": "84bb0098400a858d",
+  "src/understand/probe.py": "f56829cccad8012a",
+  "src/video/__init__.py": "a7f36e181dc77e86",
+  "src/video/ae.py": "db5f431155528651",
+  "src/video/model.py": "7da80c59ca185177",
+  "src/video/synth.py": "16f5d77975d55a27"
+ },
+ "torch": "2.11.0+cu130"
+}

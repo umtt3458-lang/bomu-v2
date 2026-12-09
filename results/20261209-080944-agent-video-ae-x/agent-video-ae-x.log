@@ -1,0 +1,8 @@
+[{"stream_name":"stdout","time":11.653944774,"data":"gerçek klip bulunamadı: /kaggle/input/**/pexels_*.npy veya ufo_*.npy (isteğe inputs ile pexels probe kernel'i ekle)\n"}
+,{"stream_name":"stderr","time":17.339983582,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":17.340011133,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":17.629803522,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":17.629829126,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":18.559884587,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19.669433054,"data":"[NbConvertApp] Writing 428601 bytes to __results__.html\n"}
+]
