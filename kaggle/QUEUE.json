@@ -470,11 +470,12 @@
   },
   {
    "request": "RUN_VIDEO_AE_X.json",
-   "status": "running",
+   "status": "failed",
    "after": [
     "RUN_UFO_X.json"
    ],
-   "account": 2
+   "account": 2,
+   "note": "other"
   },
   {
    "request": "RUN_VIDEO_LATENT_X.json",
