@@ -487,10 +487,11 @@
   },
   {
    "request": "RUN_VIDEO_AE_X2.json",
-   "status": "pending",
+   "status": "running",
    "after": [
     "RUN_UFO_X.json"
-   ]
+   ],
+   "account": 2
   }
  ],
  "accounts": [
