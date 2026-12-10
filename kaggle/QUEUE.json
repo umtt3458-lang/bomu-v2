@@ -481,7 +481,14 @@
    "request": "RUN_VIDEO_LATENT_X.json",
    "status": "pending",
    "after": [
-    "RUN_VIDEO_AE_X.json",
+    "RUN_VIDEO_AE_X2.json",
+    "RUN_UFO_X.json"
+   ]
+  },
+  {
+   "request": "RUN_VIDEO_AE_X2.json",
+   "status": "pending",
+   "after": [
     "RUN_UFO_X.json"
    ]
   }

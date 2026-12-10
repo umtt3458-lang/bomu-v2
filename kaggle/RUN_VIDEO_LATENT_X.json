@@ -46,6 +46,6 @@
  "note": "konu kosullu latent 128px (hesap 2)",
  "inputs": [
   "agent-ufo-x",
-  "agent-video-ae-x"
+  "agent-video-ae-x2"
  ]
 }
