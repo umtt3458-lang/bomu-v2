@@ -1,10 +1,10 @@
 {
-  "run_id": "20261212-193153-agent-video-ae-t64",
-  "kernel": "agent-video-ae-t64",
-  "script": "experiments/video_ae.py",
+  "run_id": "20261212-193157-agent-binding-test4",
+  "kernel": "agent-binding-test4",
+  "script": "experiments/binding_test.py",
   "gpu": true,
   "status": "timeout",
-  "output_dir": "results/20261212-193153-agent-video-ae-t64",
-  "note": "110 dk üst sınır doldu; Kaggle'da kernel hâlâ çalışıyor olabilir",
-  "duration_min": 110.9
+  "output_dir": "results/20261212-193157-agent-binding-test4",
+  "note": "150 dk üst sınır doldu; Kaggle'da kernel hâlâ çalışıyor olabilir",
+  "duration_min": 150.1
 }
