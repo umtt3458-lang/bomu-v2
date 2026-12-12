@@ -1,3 +1,3 @@
-Koşu: `20261212-193157-agent-binding-test4`, durum: `timeout`, süre: 150.1 dk
+Koşu: `20261212-192736-agent-video-latent-x`, durum: `error`, süre: 184.7 dk
 
 Bu koşuda metrics.json yok (hata ya da erken durma).

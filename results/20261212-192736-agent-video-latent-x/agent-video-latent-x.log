@@ -1,0 +1,86 @@
+[{"stream_name":"stdout","time":84.217393873,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":84.218217687,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/connection.py\", line 239, in _new_conn\n"}
+,{"stream_name":"stdout","time":84.218236334,"data":"    sock = connection.create_connection(\n"}
+,{"stream_name":"stdout","time":84.218241557,"data":"        (self._dns_host, self.port),\n"}
+,{"stream_name":"stdout","time":84.218246184,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stdout","time":84.218250908,"data":"        socket_options=self.socket_options,\n"}
+,{"stream_name":"stdout","time":84.218255611,"data":"    )\n"}
+,{"stream_name":"stdout","time":84.218259749,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/util/connection.py\", line 60, in create_connection\n"}
+,{"stream_name":"stdout","time":84.218264057,"data":"    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):\n"}
+,{"stream_name":"stdout","time":84.218268657,"data":"               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":84.218273088,"data":"  File \"/usr/lib/python3.13/socket.py\", line 983, in getaddrinfo\n"}
+,{"stream_name":"stdout","time":84.218277786,"data":"    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):\n"}
+,{"stream_name":"stdout","time":84.218281831,"data":"               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":84.218285821,"data":"socket.gaierror: [Errno -3] Temporary failure in name resolution\n"}
+,{"stream_name":"stdout","time":84.218292077,"data":"\n"}
+,{"stream_name":"stdout","time":84.218295873,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stdout","time":84.21829985,"data":"\n"}
+,{"stream_name":"stdout","time":84.2183035,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":84.219151671,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py\", line 793, in urlopen\n"}
+,{"stream_name":"stdout","time":84.219173089,"data":"    response = self._make_request(\n"}
+,{"stream_name":"stdout","time":84.219178307,"data":"        conn,\n"}
+,{"stream_name":"stdout","time":84.219182442,"data":"    ...\u003c10 lines\u003e...\n"}
+,{"stream_name":"stdout","time":84.219186687,"data":"        **response_kw,\n"}
+,{"stream_name":"stdout","time":84.219190371,"data":"    )\n"}
+,{"stream_name":"stdout","time":84.219194049,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py\", line 494, in _make_request\n"}
+,{"stream_name":"stdout","time":84.219198329,"data":"    raise new_e\n"}
+,{"stream_name":"stdout","time":84.219202091,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py\", line 470, in _make_request\n"}
+,{"stream_name":"stdout","time":84.219206251,"data":"    self._validate_conn(conn)\n"}
+,{"stream_name":"stdout","time":84.219209854,"data":"    ~~~~~~~~~~~~~~~~~~~^^^^^^\n"}
+,{"stream_name":"stdout","time":84.21921376,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py\", line 1125, in _validate_conn\n"}
+,{"stream_name":"stdout","time":84.219217968,"data":"    conn.connect()\n"}
+,{"stream_name":"stdout","time":84.219221703,"data":"    ~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stdout","time":84.21922549,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/connection.py\", line 827, in connect\n"}
+,{"stream_name":"stdout","time":84.219229706,"data":"    self.sock = sock = self._new_conn()\n"}
+,{"stream_name":"stdout","time":84.219233605,"data":"                       ~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stdout","time":84.219249144,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/connection.py\", line 246, in _new_conn\n"}
+,{"stream_name":"stdout","time":84.219253461,"data":"    raise NameResolutionError(self.host, self, e) from e\n"}
+,{"stream_name":"stdout","time":84.219257598,"data":"urllib3.exceptions.NameResolutionError: HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)\n"}
+,{"stream_name":"stdout","time":84.21926213,"data":"\n"}
+,{"stream_name":"stdout","time":84.21926582,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stdout","time":84.219269664,"data":"\n"}
+,{"stream_name":"stdout","time":84.219273352,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":84.219794749,"data":"  File \"/usr/local/lib/python3.13/dist-packages/requests/adapters.py\", line 696, in send\n"}
+,{"stream_name":"stdout","time":84.219806374,"data":"    resp = conn.urlopen(\n"}
+,{"stream_name":"stdout","time":84.219810909,"data":"        method=request.method,\n"}
+,{"stream_name":"stdout","time":84.219814839,"data":"    ...\u003c9 lines\u003e...\n"}
+,{"stream_name":"stdout","time":84.219818974,"data":"        chunked=chunked,\n"}
+,{"stream_name":"stdout","time":84.219825824,"data":"    )\n"}
+,{"stream_name":"stdout","time":84.219829507,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/connectionpool.py\", line 847, in urlopen\n"}
+,{"stream_name":"stdout","time":84.219858571,"data":"    retries = retries.increment(\n"}
+,{"stream_name":"stdout","time":84.219863536,"data":"        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n"}
+,{"stream_name":"stdout","time":84.219867739,"data":"    )\n"}
+,{"stream_name":"stdout","time":84.219871419,"data":"  File \"/usr/local/lib/python3.13/dist-packages/urllib3/util/retry.py\", line 555, in increment\n"}
+,{"stream_name":"stdout","time":84.219875649,"data":"    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]\n"}
+,{"stream_name":"stdout","time":84.219879691,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":84.219883944,"data":"urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /datasets/WenhaoWang/VideoUFO/resolve/main/VideoUFO.csv (Caused by NameResolutionError(\"HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)\"))\n"}
+,{"stream_name":"stdout","time":84.219889951,"data":"\n"}
+,{"stream_name":"stdout","time":84.219893324,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stdout","time":84.219897557,"data":"\n"}
+,{"stream_name":"stdout","time":84.219901113,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":84.220758167,"data":"  File \"/kaggle/working/job/experiments/video_latent.py\", line 204, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":84.220771832,"data":"    sys.exit(main())\n"}
+,{"stream_name":"stdout","time":84.220776003,"data":"             ~~~~^^\n"}
+,{"stream_name":"stdout","time":84.220779832,"data":"  File \"/kaggle/working/job/experiments/video_latent.py\", line 118, in main\n"}
+,{"stream_name":"stdout","time":84.220783916,"data":"    tab = topic_table_from_csv(a.csv, {member_id(n) for n in names})\n"}
+,{"stream_name":"stdout","time":84.220787811,"data":"  File \"/kaggle/working/job/src/video/labels.py\", line 54, in topic_table_from_csv\n"}
+,{"stream_name":"stdout","time":84.220800359,"data":"    resp = requests.get(src, stream=True, timeout=300)\n"}
+,{"stream_name":"stdout","time":84.220804129,"data":"  File \"/usr/local/lib/python3.13/dist-packages/requests/api.py\", line 87, in get\n"}
+,{"stream_name":"stdout","time":84.220807874,"data":"    return request(\"get\", url, params=params, **kwargs)\n"}
+,{"stream_name":"stdout","time":84.220811896,"data":"  File \"/usr/local/lib/python3.13/dist-packages/requests/api.py\", line 71, in request\n"}
+,{"stream_name":"stdout","time":84.220815967,"data":"    return session.request(method=method, url=url, **kwargs)\n"}
+,{"stream_name":"stdout","time":84.220819901,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":84.220823658,"data":"  File \"/usr/local/lib/python3.13/dist-packages/requests/sessions.py\", line 651, in request\n"}
+,{"stream_name":"stdout","time":84.220827696,"data":"    resp = self.send(prep, **send_kwargs)\n"}
+,{"stream_name":"stdout","time":84.220847178,"data":"  File \"/usr/local/lib/python3.13/dist-packages/requests/sessions.py\", line 784, in send\n"}
+,{"stream_name":"stdout","time":84.220856708,"data":"    r = adapter.send(request, **kwargs)\n"}
+,{"stream_name":"stdout","time":84.220861323,"data":"  File \"/usr/local/lib/python3.13/dist-packages/requests/adapters.py\", line 729, in send\n"}
+,{"stream_name":"stdout","time":84.22086602,"data":"    raise ConnectionError(e, request=request)\n"}
+,{"stream_name":"stdout","time":84.220870116,"data":"requests.exceptions.ConnectionError: HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /datasets/WenhaoWang/VideoUFO/resolve/main/VideoUFO.csv (Caused by NameResolutionError(\"HTTPSConnection(host='huggingface.co', port=443): Failed to resolve 'huggingface.co' ([Errno -3] Temporary failure in name resolution)\"))\n"}
+,{"stream_name":"stderr","time":89.982553856,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":89.982592999,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":90.293434921,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":90.293462056,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":91.218713089,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":92.413810934,"data":"[NbConvertApp] Writing 440345 bytes to __results__.html\n"}
+]
