@@ -479,12 +479,13 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_X.json",
-   "status": "fixing",
+   "status": "failed",
    "after": [
     "RUN_VIDEO_AE_X2.json",
     "RUN_UFO_X.json"
    ],
-   "account": 2
+   "account": 2,
+   "note": "code_error"
   },
   {
    "request": "RUN_VIDEO_AE_X2.json",
