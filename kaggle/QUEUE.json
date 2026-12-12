@@ -515,8 +515,9 @@
   },
   {
    "request": "RUN_BINDING4.json",
-   "status": "running",
-   "account": 4
+   "status": "failed",
+   "account": 4,
+   "note": "timeout"
   }
  ],
  "accounts": [
