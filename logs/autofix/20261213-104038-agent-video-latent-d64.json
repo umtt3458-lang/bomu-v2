@@ -1,0 +1,16 @@
+{
+ "run_id": "20261213-104038-agent-video-latent-d64",
+ "diagnosis": "The CSV reader is created with a file object opened directly in the else branch (`reader = csv.DictReader(open(src, ...))`). The temporary file object can be garbage‑collected, causing it to be closed before iteration, which raises `ValueError: I/O operation on closed file.` Wrapping the file opening in a `with` block ensures the file stays open for the entire iteration.",
+ "edits": [
+  {
+   "path": "src/video/labels.py",
+   "old": "    else:\n        reader = csv.DictReader(open(src, encoding=\"utf-8\", newline=\"\"))\n    for row in reader:\n        if row[\"ID\"] in ids:\n            out[row[\"ID\"]] = {\"topic\": row[\"Topic\"], \"dyn\": row.get(\"Dynamic Degree\")}\n    return out",
+   "new": "    else:\n        # Open the CSV file using a context manager to keep it alive during iteration.\n        with open(src, encoding=\"utf-8\", newline=\"\") as f:\n            reader = csv.DictReader(f)\n            for row in reader:\n                if row[\"ID\"] in ids:\n                    out[row[\"ID\"]] = {\"topic\": row[\"Topic\"], \"dyn\": row.get(\"Dynamic Degree\")}\n    return out"
+  }
+ ],
+ "paths": [
+  "src/video/labels.py",
+  "experiments/video_latent.py"
+ ],
+ "model": "openai/gpt-oss-120b"
+}

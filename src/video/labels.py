@@ -70,8 +70,10 @@ def topic_table_from_csv(src, ids):
         resp.raise_for_status()
         reader = csv.DictReader(lines_from_chunks(resp.iter_content(chunk_size=1 << 20)))
     else:
-        reader = csv.DictReader(open(src, encoding="utf-8", newline=""))
-    for row in reader:
-        if row["ID"] in ids:
-            out[row["ID"]] = {"topic": row["Topic"], "dyn": row.get("Dynamic Degree")}
+        # Open the CSV file using a context manager to keep it alive during iteration.
+        with open(src, encoding="utf-8", newline="") as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                if row["ID"] in ids:
+                    out[row["ID"]] = {"topic": row["Topic"], "dyn": row.get("Dynamic Degree")}
     return out
