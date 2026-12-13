@@ -52,3 +52,21 @@ def test_latent_topic_conditioning_smoke(tmp_path):
                         "--topic-cond", "2", "--topic-min", "3", "--dynamic-only", "--csv", str(csv)]) == 0
     assert sorted(json.loads((o2 / "topics.json").read_text(encoding="utf-8"))) == ["a", "b"]
     assert (o2 / "samples_eval1.gif").is_file()
+
+
+def test_latent_concept_conditioning_smoke(tmp_path):
+    arr = (np.random.rand(24, 4, 32, 32, 3) * 255).astype(np.uint8)
+    np.save(tmp_path / "ufo_24.npy", arr)
+    (tmp_path / "ufo_24.json").write_text(json.dumps([f"VideoUFO/v.{i}.mp4" for i in range(24)]), encoding="utf-8")
+    csv = tmp_path / "t.csv"
+    caps = ["a dog runs on green grass", "a red car drives on the road"]
+    csv.write_text("ID,Topic,Detailed Caption,Dynamic Degree\n" + "".join(
+        f'v.{i},a,"{caps[i % 2]} number{i}",1\n' for i in range(24)), encoding="utf-8")
+    o1, o2 = tmp_path / "ae", tmp_path / "lat"
+    assert ae_main(["--smoke", "--real-dir", str(tmp_path), "--out", str(o1)]) == 0
+    assert latent_main(["--smoke", "--tconv", "--ae-file", str(o1 / "ae_video.pt"), "--real-dir", str(tmp_path), "--out", str(o2),
+                        "--concept-cond", "16", "--concept-min", "3", "--concept-max-df", "0.9", "--dynamic-only",
+                        "--csv", str(csv)]) == 0
+    cj = json.loads((o2 / "concepts.json").read_text(encoding="utf-8"))
+    assert "dog" in cj["vocab"] and "car" in cj["vocab"]
+    assert (o2 / "samples_eval1.gif").is_file()

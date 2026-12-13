@@ -29,7 +29,7 @@ def test_load_names_and_csv(tmp_path):
     csv = tmp_path / "t.csv"
     csv.write_text("ID,Topic,Dynamic Degree\nv.0,dog,1\nv.1,tree,0\nzz,cat,1\n")
     tab = L.topic_table_from_csv(str(csv), ["v.0", "v.1", "v.2"])
-    assert tab == {"v.0": {"topic": "dog", "dyn": "1"}, "v.1": {"topic": "tree", "dyn": "0"}}
+    assert tab == {"v.0": {"topic": "dog", "dyn": "1", "caption": ""}, "v.1": {"topic": "tree", "dyn": "0", "caption": ""}}
 
 
 def test_lines_from_chunks_handles_split_utf8_and_quoted_newlines():

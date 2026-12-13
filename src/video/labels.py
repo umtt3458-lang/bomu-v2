@@ -75,5 +75,41 @@ def topic_table_from_csv(src, ids):
             reader = csv.DictReader(f)
             for row in reader:
                 if row["ID"] in ids:
-                    out[row["ID"]] = {"topic": row["Topic"], "dyn": row.get("Dynamic Degree")}
+                    out[row["ID"]] = {"topic": row["Topic"], "dyn": row.get("Dynamic Degree"), "caption": row.get("Detailed Caption", "")}
+    return out
+
+
+def concept_matrix(names, table, vocab_size=1024, min_clips=20, max_df=0.12, limit=40):
+    """Her klip için altyazıdan kavram çok-sıcak vektörü. Sözcük: seçilen kliplerde min_clips..max_df*N aralığında geçen en sık vocab_size sözcük.
+    Dönüş: (list[list[int]] klip başına sözcük indeksleri, vocab listesi). Dolgu ve çok nadir sözcükler dışarıda kalır."""
+    from collections import Counter
+    words = []
+    for n in names:
+        cap = table.get(member_id(n), {}).get("caption", "")
+        words.append(_caption_words(cap, limit))
+    df = Counter(w for ws in words for w in set(ws))
+    n = max(1, len(names))
+    vocab = [w for w, c in df.most_common() if min_clips <= c <= max_df * n][:vocab_size]
+    index = {w: i for i, w in enumerate(vocab)}
+    return [[index[w] for w in ws if w in index] for ws in words], vocab
+
+
+_STOP = set("""a an the and or but of in on at to from with without by for as is are was were be been being it its this that these those
+there their they them he she his her him we you i me my our your who whom which what when where while than then so such very more most
+some any each all both few many much one two three into onto over under above below up down out off again further once only own same
+too can will just also not no nor how why has have had do does did doing would could should may might must about against between through
+during before after video videos scene shot frame clip camera appears seems seem shows show showing shown begins begin opens open
+continues continue throughout progresses progress next finally another other around near behind front""".split())
+
+
+def _caption_words(text, limit=40):
+    import re
+    seen, out = set(), []
+    for w in re.findall(r"[a-z][a-z\-]{2,}", str(text).lower()):
+        if w in _STOP or w in seen:
+            continue
+        seen.add(w)
+        out.append(w)
+        if len(out) >= limit:
+            break
     return out

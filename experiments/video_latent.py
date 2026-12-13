@@ -45,6 +45,9 @@ def parse_args(argv=None):
     ap.add_argument("--topic-cond", type=int, default=0, help=">0: en sık N konuya göre koşullu eğitim (UFO Topic), 0=koşulsuz")
     ap.add_argument("--topic-min", type=int, default=50)
     ap.add_argument("--cfg", type=float, default=3.0)
+    ap.add_argument("--concept-min", type=int, default=20)
+    ap.add_argument("--concept-max-df", type=float, default=0.12)
+    ap.add_argument("--concept-cond", type=int, default=0, help=">0: altyazı kavramlarından çok-sıcak koşul (bu kadar sözcük); konu koşuluna alternatif")
     ap.add_argument("--dynamic-only", action="store_true", help="yalnızca VideoUFO Dynamic Degree=1 (hareketli) kliplerle eğit; --topic-cond gerekir")
     ap.add_argument("--csv", default="https://huggingface.co/datasets/WenhaoWang/VideoUFO/resolve/main/VideoUFO.csv")
     ap.add_argument("--smoke", action="store_true")
@@ -62,12 +65,24 @@ def encode_all(ae, x, mu, sd, dev, chunk=16):
 
 
 @torch.no_grad()
-def generate(ev, ae, a, dev, shape, mu, sd, n, chunk=4, n_topics=0):
+def generate(ev, ae, a, dev, shape, mu, sd, n, chunk=4, n_topics=0, cvecs=None):
     """n_topics>0: i. örnek konu (i % n_topics) ile üretilir, CFG ağırlığı a.cfg; yoksa koşulsuz."""
     gen = torch.Generator(device=dev).manual_seed(7)
     vids = []
     model = ev
-    if n_topics:
+    if cvecs is not None:
+        n = min(n, len(cvecs))
+        class _CfgF(nn.Module):
+            def __init__(s):
+                super().__init__()
+                s.m = ev
+
+            def forward(s, x, t, c):
+                cond = s.m(x, t, c)
+                un = s.m(x, t, torch.zeros_like(c))
+                return un + a.cfg * (cond - un)
+        model = _CfgF()
+    elif n_topics:
         class _Cfg(nn.Module):
             def __init__(s):
                 super().__init__()
@@ -80,7 +95,10 @@ def generate(ev, ae, a, dev, shape, mu, sd, n, chunk=4, n_topics=0):
         model = _Cfg()
     for i in range(0, n, chunk):
         k = min(chunk, n - i)
-        c = (torch.arange(i, i + k, device=dev) % n_topics) if n_topics else torch.full((k,), NULL, device=dev)
+        if cvecs is not None:
+            c = cvecs[i:i + k].float()
+        else:
+            c = (torch.arange(i, i + k, device=dev) % n_topics) if n_topics else torch.full((k,), NULL, device=dev)
         with autocast_ctx(dev.type, "fp16"):
             z = sample_heun(model, (k, *shape), steps=a.sample_steps, cond=c, device=str(dev), generator=gen)
             vids.append(ae.decode(z.float() * sd + mu).float().clamp(-1, 1))
@@ -109,7 +127,29 @@ def main(argv=None):
     sd = blob["sd"].view(1, 1, -1, 1, 1).to(dev)
     train, held = load_real_clips(a.real_dir, cfg["frames"], cfg["size"], dev)
     K, cls_all, topics = 0, None, []
-    if a.topic_cond > 0:
+    C_all = C_held = None
+    keep_dyn = None
+    if a.concept_cond > 0:
+        from src.video.labels import concept_matrix, load_names, member_id, topic_table_from_csv
+        names = load_names(a.real_dir)
+        if len(names) != len(train) + len(held):
+            raise SystemExit(f"klip adı sayısı ({len(names)}) klip sayısıyla ({len(train) + len(held)}) eşleşmiyor")
+        tab = topic_table_from_csv(a.csv, {member_id(n) for n in names})
+        rows, vocab = concept_matrix(names, tab, vocab_size=a.concept_cond, min_clips=a.concept_min, max_df=a.concept_max_df)
+        V = len(vocab)
+        if V < 8:
+            raise SystemExit("kavram sözlüğü çok küçük (altyazı eşleşmesi yok?)")
+        M = torch.zeros(len(names), V)
+        for i, ws in enumerate(rows):
+            if ws:
+                M[i, ws] = 1.0
+        M = M / M.sum(1, keepdim=True).clamp(min=1).sqrt()   # klip başına birim ölçek
+        C_all, C_held = M[:len(train)].to(dev), M[len(train):].to(dev)
+        (out / "concepts.json").write_text(json.dumps({"vocab": vocab, "held_concepts": [[vocab[j] for j in ws] for ws in rows[len(train):][:a.n_eval]]}, ensure_ascii=False), encoding="utf-8")
+        print(f"kavram koşullu: {V} sözcük, kavramı olan klip {sum(1 for r in rows if r)}/{len(rows)}; örnek {vocab[:15]}", flush=True)
+        if a.dynamic_only:
+            keep_dyn = torch.tensor([str(tab.get(member_id(n), {}).get("dyn", "0")).strip() in ("1", "1.0", "True", "true") for n in names[:len(train)]], device=dev)
+    elif a.topic_cond > 0:
         from src.video.labels import load_names, topic_classes, topic_table_from_csv
         names = load_names(a.real_dir)
         n_total = len(train) + len(held)
@@ -122,7 +162,6 @@ def main(argv=None):
         if K == 0:
             raise SystemExit("hiç konu seçilemedi (topic-min çok yüksek ya da eşleşme yok)")
         cls_all = torch.tensor([K if c < 0 else c for c in cls], device=dev)   # seçilmeyen konu = koşulsuz sınıf K
-        keep_dyn = None
         if a.dynamic_only:
             keep_dyn = torch.tensor([str(tab.get(member_id(n), {}).get("dyn", "0")).strip() in ("1", "1.0", "True", "true")
                                      for n in names[:len(train)]], device=dev)
@@ -130,8 +169,12 @@ def main(argv=None):
         (out / "topics.json").write_text(json.dumps(topics, ensure_ascii=False), encoding="utf-8")
         print(f"konu koşullu: {K} konu {topics[:10]}, etiketli klip {int((cls_all < K).sum())}/{len(cls_all)}", flush=True)
     z_all = encode_all(ae, train, mu, sd, dev)
-    if K and keep_dyn is not None and int(keep_dyn.sum()) > 100:   # hareketsiz klipler atılır
-        z_all, cls_all = z_all[keep_dyn], cls_all[keep_dyn]
+    if keep_dyn is not None and int(keep_dyn.sum()) > 100:   # hareketsiz klipler atılır
+        z_all = z_all[keep_dyn]
+        if K:
+            cls_all = cls_all[keep_dyn]
+        if C_all is not None:
+            C_all = C_all[keep_dyn]
     del train   # uint8 klipler (128px'te ~8 GB) GPU'da kalmasın; eğitim yalnızca gizli kodları kullanır
     if dev.type == "cuda":
         torch.cuda.empty_cache()
@@ -141,8 +184,8 @@ def main(argv=None):
         ceiling = ae(held[:8].to(dev)).float().clamp(-1, 1)
     m = {"config": vars(a), "ae": cfg, "real_clips": temporal_stats(held), "ae_ceiling": temporal_stats(ceiling), "curve": []}
     nc = (K + 1) if K else NULL + 1
-    model = VideoUNet(base=a.base, attn=a.attn, tconv=a.tconv, io_ch=shape[1], n_classes=nc).to(dev)
-    ev = VideoUNet(base=a.base, attn=a.attn, tconv=a.tconv, io_ch=shape[1], n_classes=nc).to(dev).eval()
+    model = VideoUNet(base=a.base, attn=a.attn, tconv=a.tconv, io_ch=shape[1], n_classes=nc, feat_dim=C_all.shape[1] if C_all is not None else 0).to(dev)
+    ev = VideoUNet(base=a.base, attn=a.attn, tconv=a.tconv, io_ch=shape[1], n_classes=nc, feat_dim=C_all.shape[1] if C_all is not None else 0).to(dev).eval()
     ema = EMA(model, decay=0.999)
     opt = torch.optim.AdamW(model.parameters(), lr=a.lr)
     scaler = torch.amp.GradScaler("cuda", enabled=dev.type == "cuda")
@@ -159,7 +202,9 @@ def main(argv=None):
         tv = t.view(-1, 1, 1, 1, 1)
         x0 = torch.randn_like(x1)
         xt = (1 - tv) * x0 + tv * x1
-        if K:
+        if C_all is not None:
+            d = C_all[idx] * (torch.rand(len(x1), 1, device=dev) >= 0.1)   # %10 sıfır vektör = koşulsuz (CFG)
+        elif K:
             d = torch.where(torch.rand(len(x1), device=dev) < 0.1, torch.full_like(idx, K), cls_all[idx])   # %10 koşulsuz (CFG için)
         else:
             d = torch.full((len(x1),), NULL, device=dev)
@@ -190,7 +235,7 @@ def main(argv=None):
             trained += time.time() - tick
             marks.pop(0)
             ema.copy_to(ev)
-            vid = generate(ev, ae, a, dev, shape, mu, sd, a.n_eval, n_topics=K)
+            vid = generate(ev, ae, a, dev, shape, mu, sd, a.n_eval, n_topics=K, cvecs=C_held)
             r = temporal_stats(vid)
             r.update(step=step, train_minutes=trained / 60, loss=float(loss))
             m["curve"].append(r)

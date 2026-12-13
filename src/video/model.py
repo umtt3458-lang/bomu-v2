@@ -71,10 +71,10 @@ class TemporalStage(nn.Module):
 class VideoUNet(nn.Module):
     """attn: "mid" | "all" | "none";  tconv: True ise aynı noktalara zamansal evrişim de eklenir."""
 
-    def __init__(self, base=48, mults=(1, 2, 4), n_classes=NULL + 1, attn="mid", tconv=False, layers=2, io_ch=3):
+    def __init__(self, base=48, mults=(1, 2, 4), n_classes=NULL + 1, attn="mid", tconv=False, layers=2, io_ch=3, feat_dim=0):
         super().__init__()
         assert attn in ("mid", "all", "none")
-        self.spatial = TinyUNet(base=base, mults=mults, n_classes=n_classes, io_ch=io_ch)
+        self.spatial = TinyUNet(base=base, mults=mults, n_classes=n_classes, io_ch=io_ch, feat_dim=feat_dim)
         self._bt = (1, 1)
         self.temporal = nn.ModuleList()
         chans = [base] + [base * m for m in mults]
@@ -97,7 +97,7 @@ class VideoUNet(nn.Module):
         self._bt = (B, T)
         if t.dim() == 0:
             t = t.expand(B)
-        c = None if cond is None else cond.repeat_interleave(T)
+        c = None if cond is None else cond.repeat_interleave(T, dim=0)   # (B,) sınıf ya da (B,F) öznitelik koşulu
         out = self.spatial(x.flatten(0, 1), t.repeat_interleave(T), c)
         return out.view(B, T, *out.shape[1:])
 
