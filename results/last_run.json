@@ -1,10 +1,10 @@
 {
-  "run_id": "20261213-102341-agent-video-latent-x2",
-  "kernel": "agent-video-latent-x2",
+  "run_id": "20261213-153803-agent-video-latent-x3",
+  "kernel": "agent-video-latent-x3",
   "script": "experiments/video_latent.py",
   "gpu": true,
-  "status": "timeout",
-  "output_dir": "results/20261213-102341-agent-video-latent-x2",
-  "note": "260 dk üst sınır doldu; Kaggle'da kernel hâlâ çalışıyor olabilir",
-  "duration_min": 260.5
+  "status": "push_failed",
+  "output_dir": "results/20261213-153803-agent-video-latent-x3",
+  "note": "Kernel push error: Maximum batch GPU session count of 2 reached.",
+  "duration_min": 0.0
 }
