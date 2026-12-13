@@ -497,13 +497,13 @@
   },
   {
    "request": "RUN_VIDEO_AE_T64.json",
-   "status": "failed",
+   "status": "done",
    "after": [
     "RUN_UFO_B.json",
     "RUN_UFO_C.json"
    ],
    "account": 2,
-   "note": "timeout"
+   "note": "kaggle COMPLETE, elle done"
   },
   {
    "request": "RUN_VIDEO_LATENT_T64.json",
