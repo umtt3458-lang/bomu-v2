@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":76.302626636,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":76.303140259,"data":"  File \"/kaggle/working/job/experiments/video_latent.py\", line 204, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":76.303155282,"data":"    sys.exit(main())\n"}
+,{"stream_name":"stdout","time":76.303161117,"data":"             ~~~~^^\n"}
+,{"stream_name":"stdout","time":76.303168873,"data":"  File \"/kaggle/working/job/experiments/video_latent.py\", line 118, in main\n"}
+,{"stream_name":"stdout","time":76.303172003,"data":"    tab = topic_table_from_csv(a.csv, {member_id(n) for n in names})\n"}
+,{"stream_name":"stdout","time":76.303174635,"data":"  File \"/kaggle/working/job/src/video/labels.py\", line 60, in topic_table_from_csv\n"}
+,{"stream_name":"stdout","time":76.303177111,"data":"    for row in reader:\n"}
+,{"stream_name":"stdout","time":76.303179535,"data":"               ^^^^^^\n"}
+,{"stream_name":"stdout","time":76.303224249,"data":"  File \"/usr/lib/python3.13/csv.py\", line 178, in __next__\n"}
+,{"stream_name":"stdout","time":76.30322899,"data":"    row = next(self.reader)\n"}
+,{"stream_name":"stdout","time":76.303232618,"data":"ValueError: I/O operation on closed file.\n"}
+,{"stream_name":"stderr","time":81.747656788,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":81.747699348,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":82.024940387,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":82.024968598,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":82.864860968,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":83.887534707,"data":"[NbConvertApp] Writing 440373 bytes to __results__.html\n"}
+]

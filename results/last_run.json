@@ -1,10 +1,10 @@
 {
-  "run_id": "20261212-192736-agent-video-latent-x",
-  "kernel": "agent-video-latent-x",
+  "run_id": "20261213-102549-agent-video-latent-t64",
+  "kernel": "agent-video-latent-t64",
   "script": "experiments/video_latent.py",
   "gpu": true,
   "status": "error",
-  "output_dir": "results/20261212-192736-agent-video-latent-x",
+  "output_dir": "results/20261213-102549-agent-video-latent-t64",
   "note": "",
-  "duration_min": 184.7
+  "duration_min": 2.2
 }
