@@ -560,7 +560,7 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_X3.json",
-   "status": "pending",
+   "status": "running",
    "after": [
     "RUN_VIDEO_AE_X2.json",
     "RUN_UFO_X.json"
