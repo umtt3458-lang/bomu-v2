@@ -1,10 +1,10 @@
 {
-  "run_id": "20261213-104042-agent-binding-test5",
-  "kernel": "agent-binding-test5",
-  "script": "experiments/binding_test.py",
+  "run_id": "20261213-105027-agent-video-latent-t64b",
+  "kernel": "agent-video-latent-t64b",
+  "script": "experiments/video_latent.py",
   "gpu": true,
   "status": "complete",
-  "output_dir": "results/20261213-104042-agent-binding-test5",
-  "note": " | 50MB üstü silindi: cifar-10-python.tar.gz",
-  "duration_min": 83.0
+  "output_dir": "results/20261213-105027-agent-video-latent-t64b",
+  "note": "",
+  "duration_min": 125.3
 }

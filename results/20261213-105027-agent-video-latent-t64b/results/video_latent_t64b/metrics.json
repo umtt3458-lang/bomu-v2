@@ -1,0 +1,73 @@
+{
+ "config": {
+  "ae_file": "ae_video.pt",
+  "real_dir": "/kaggle/input",
+  "base": 64,
+  "attn": "none",
+  "tconv": true,
+  "batch": 16,
+  "lr": 0.0004,
+  "train_min": 120.0,
+  "evals": 4,
+  "sample_steps": 25,
+  "n_eval": 16,
+  "out": "/kaggle/working/results/video_latent_t64b",
+  "topic_cond": 20,
+  "topic_min": 100,
+  "cfg": 3.0,
+  "dynamic_only": false,
+  "csv": "https://huggingface.co/datasets/WenhaoWang/VideoUFO/resolve/main/VideoUFO.csv",
+  "smoke": false
+ },
+ "ae": {
+  "ch": 48,
+  "latent": 8,
+  "frames": 16,
+  "size": 64
+ },
+ "real_clips": {
+  "mean_change": 0.052555572241544724,
+  "flicker": 1.5471984148025513
+ },
+ "ae_ceiling": {
+  "mean_change": 0.01944519765675068,
+  "flicker": 0.9511885643005371
+ },
+ "curve": [
+  {
+   "mean_change": 0.0388772077858448,
+   "flicker": 1.0371394157409668,
+   "step": 35150,
+   "train_minutes": 30.00007449388504,
+   "loss": 0.5506824254989624
+  },
+  {
+   "mean_change": 0.04631128907203674,
+   "flicker": 1.0511301755905151,
+   "step": 70337,
+   "train_minutes": 60.00084100564321,
+   "loss": 0.4820402264595032
+  },
+  {
+   "mean_change": 0.04532090574502945,
+   "flicker": 1.0829662084579468,
+   "step": 105558,
+   "train_minutes": 90.00022219022115,
+   "loss": 0.3943836987018585
+  },
+  {
+   "mean_change": 0.04973622411489487,
+   "flicker": 1.0980089902877808,
+   "step": 140763,
+   "train_minutes": 120.00002350012461,
+   "loss": 0.46415331959724426
+  }
+ ],
+ "summary": {
+  "mean_change": 0.04973622411489487,
+  "flicker": 1.0980089902877808,
+  "step": 140763,
+  "train_minutes": 120.00002350012461,
+  "loss": 0.46415331959724426
+ }
+}
