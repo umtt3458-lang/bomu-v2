@@ -581,13 +581,14 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_C64.json",
-   "status": "running",
+   "status": "failed",
    "after": [
     "RUN_UFO_B.json",
     "RUN_UFO_C.json",
     "RUN_VIDEO_AE_T64.json"
    ],
-   "account": 2
+   "account": 2,
+   "note": "timeout"
   }
  ],
  "accounts": [
