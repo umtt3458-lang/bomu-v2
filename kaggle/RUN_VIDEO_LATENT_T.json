@@ -20,7 +20,7 @@
   "16"
  ],
  "gpu": true,
- "internet": false,
+ "internet": true,
  "timeout_minutes": 260,
  "extra_files": [
   "experiments/video_toy.py",
