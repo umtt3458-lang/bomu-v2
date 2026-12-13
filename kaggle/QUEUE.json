@@ -581,12 +581,13 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_C64.json",
-   "status": "pending",
+   "status": "running",
    "after": [
     "RUN_UFO_B.json",
     "RUN_UFO_C.json",
     "RUN_VIDEO_AE_T64.json"
-   ]
+   ],
+   "account": 2
   }
  ],
  "accounts": [
