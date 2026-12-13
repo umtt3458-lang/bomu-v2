@@ -43,18 +43,32 @@ def load_names(root):
     return names
 
 
+def lines_from_chunks(chunks):
+    """Bayt parçaları -> satır sonları korunmuş metin satırları (csv, tırnaklı çok satırlı alanları böyle doğru okur)."""
+    import codecs
+    dec = codecs.getincrementaldecoder("utf-8")("replace")
+    buf = ""
+    for ch in chunks:
+        buf += dec.decode(ch)
+        parts = buf.split("\n")
+        buf = parts.pop()
+        for ln in parts:
+            yield ln + "\n"
+    buf += dec.decode(b"", final=True)
+    if buf:
+        yield buf
+
+
 def topic_table_from_csv(src, ids):
     """VideoUFO.csv'den (URL ya da yol) yalnızca istenen id'lerin konusunu ve hareket skorunu akıtarak okur -> {id: {"topic","dyn"}}. Yalnızca standart kütüphane."""
     import csv
-    import io
     ids = set(ids)
     out = {}
     if str(src).startswith("http"):
         import requests
         resp = requests.get(src, stream=True, timeout=300)
         resp.raise_for_status()
-        text = io.TextIOWrapper(resp.raw, encoding="utf-8", newline="")
-        reader = csv.DictReader(text)
+        reader = csv.DictReader(lines_from_chunks(resp.iter_content(chunk_size=1 << 20)))
     else:
         reader = csv.DictReader(open(src, encoding="utf-8", newline=""))
     for row in reader:

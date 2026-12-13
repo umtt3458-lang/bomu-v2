@@ -30,3 +30,11 @@ def test_load_names_and_csv(tmp_path):
     csv.write_text("ID,Topic,Dynamic Degree\nv.0,dog,1\nv.1,tree,0\nzz,cat,1\n")
     tab = L.topic_table_from_csv(str(csv), ["v.0", "v.1", "v.2"])
     assert tab == {"v.0": {"topic": "dog", "dyn": "1"}, "v.1": {"topic": "tree", "dyn": "0"}}
+
+
+def test_lines_from_chunks_handles_split_utf8_and_quoted_newlines():
+    import csv
+    data = 'ID,Topic,Caption\nv.0,köpek,"iki\nsatır"\nv.1,ağaç,x\n'.encode("utf-8")
+    chunks = [data[i:i + 5] for i in range(0, len(data), 5)]      # çok baytlı karakterleri bölen küçük parçalar
+    rows = list(csv.DictReader(L.lines_from_chunks(chunks)))
+    assert [r["Topic"] for r in rows] == ["köpek", "ağaç"] and rows[0]["Caption"] == "iki\nsatır"
