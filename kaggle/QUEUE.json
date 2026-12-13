@@ -550,7 +550,7 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_T64B.json",
-   "status": "running",
+   "status": "done",
    "after": [
     "RUN_VIDEO_AE_T64.json",
     "RUN_UFO_B.json",
