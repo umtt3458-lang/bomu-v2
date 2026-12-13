@@ -560,24 +560,22 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_X3.json",
-   "status": "failed",
+   "status": "pending",
    "after": [
     "RUN_VIDEO_AE_X2.json",
     "RUN_UFO_X.json"
    ],
-   "account": 2,
-   "note": "push_failed"
+   "account": 2
   },
   {
    "request": "RUN_VIDEO_LATENT_D64B.json",
-   "status": "failed",
+   "status": "pending",
    "after": [
     "RUN_VIDEO_AE_T64.json",
     "RUN_UFO_B.json",
     "RUN_UFO_C.json"
    ],
-   "account": 2,
-   "note": "push_failed"
+   "account": 2
   },
   {
    "request": "RUN_VIDEO_LATENT_C64.json",
