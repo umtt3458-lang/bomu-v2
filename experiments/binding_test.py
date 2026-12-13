@@ -24,7 +24,7 @@ import torch.nn.functional as F  # noqa: E402
 
 from src.diffusion.flow import flow_matching_loss, sample_heun  # noqa: E402
 from src.diffusion.memory import EMA  # noqa: E402
-from src.diffusion.model_xattn import XAttnUNet  # noqa: E402
+from src.diffusion.model_xattn import XAttnUNet, set_layout  # noqa: E402
 from src.understand.common import get_device, load_cifar10, set_seed  # noqa: E402
 
 N_TRAIN, N_VAL = 49000, 1000   # CIFAR-10 eğitim kümesi 50000: toplam bunu aşmamalı
@@ -67,10 +67,12 @@ class Cond(nn.Module):
 
 
 class Net(nn.Module):
-    def __init__(self, base, bound):
+    def __init__(self, base, bound, masked=False):
         super().__init__()
         self.cond = Cond(64, bound)
         self.unet = XAttnUNet(base=base, tok_dim=64, n_tok=2, mults=(1, 2, 4))
+        if masked:   # sol token yalnızca sol yarıya, sağ token yalnızca sağ yarıya bakar
+            set_layout(self.unet, [(0.0, 0.5), (0.5, 1.0)])
 
     def forward(self, x, t, c):
         return self.unet(x, t, self.cond(c[:, 0].long(), c[:, 1].long()))
@@ -100,8 +102,8 @@ def evaluate(net, clf, dev, a, b, steps, gen):
             "ikisi": ((pl == a) & (pr == b)).float().mean().item()}, x
 
 
-def run_mode(bound, x, y, dev, a, out):
-    net = Net(a.base, bound).to(dev)
+def run_mode(bound, x, y, dev, a, out, masked=False):
+    net = Net(a.base, bound, masked).to(dev)
     ema = EMA(net, 0.999)
     opt = torch.optim.AdamW(net.parameters(), 2e-4)
     gen = torch.Generator().manual_seed(1)
@@ -117,7 +119,7 @@ def run_mode(bound, x, y, dev, a, out):
         ema.update(net)
         step += 1
         if step % 500 == 0:
-            print(f"{'bound' if bound else 'bag'} adım {step} kayıp {loss.item():.3f}", flush=True)
+            print(f"{'masked' if masked else 'bound' if bound else 'bag'} adım {step} kayıp {loss.item():.3f}", flush=True)
     return net, ema, step
 
 
@@ -147,16 +149,16 @@ def main(argv=None):
     gen = torch.Generator().manual_seed(5)
     xc, yc = x.cpu(), y.cpu()
     _, ea, eb = make_pairs(xc, yc, a.n_eval, gen)
-    for bound in (False, True):
-        net, ema, steps = run_mode(bound, xc, yc, dev, a, out)
-        ev = Net(a.base, bound).to(dev).eval()
+    for bound, masked in ((False, False), (True, False), (True, True)):
+        net, ema, steps = run_mode(bound, xc, yc, dev, a, out, masked)
+        ev = Net(a.base, bound, masked).to(dev).eval()
         ev.load_state_dict(net.state_dict())
         ema.copy_to(ev)
-        name = "bound" if bound else "bag"
+        name = "masked" if masked else "bound" if bound else "bag"
         m, imgs = evaluate(ev, clf, dev, ea, eb, a.sample_steps, torch.Generator(device=dev).manual_seed(3))
         m["adim"] = steps
         res[name] = m
-        if bound:   # sıra değişimi: sol=b, sağ=a istendiğinde de doğru yere gidiyor mu
+        if bound and not masked:   # sıra değişimi: sol=b, sağ=a istendiğinde de doğru yere gidiyor mu
             m2, _ = evaluate(ev, clf, dev, eb, ea, a.sample_steps, torch.Generator(device=dev).manual_seed(4))
             res["bound_takas"] = m2
         try:

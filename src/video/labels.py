@@ -44,7 +44,7 @@ def load_names(root):
 
 
 def topic_table_from_csv(src, ids):
-    """VideoUFO.csv'den (URL ya da yol) yalnızca istenen id'lerin konusunu akıtarak okur -> {id: {"topic": ...}}. Yalnızca standart kütüphane."""
+    """VideoUFO.csv'den (URL ya da yol) yalnızca istenen id'lerin konusunu ve hareket skorunu akıtarak okur -> {id: {"topic","dyn"}}. Yalnızca standart kütüphane."""
     import csv
     import io
     ids = set(ids)
@@ -59,5 +59,5 @@ def topic_table_from_csv(src, ids):
         reader = csv.DictReader(open(src, encoding="utf-8", newline=""))
     for row in reader:
         if row["ID"] in ids:
-            out[row["ID"]] = {"topic": row["Topic"]}
+            out[row["ID"]] = {"topic": row["Topic"], "dyn": row.get("Dynamic Degree")}
     return out

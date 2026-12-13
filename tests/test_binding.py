@@ -27,3 +27,14 @@ def test_smoke(tmp_path):
 
 def test_real_data_sizes_fit_cifar():
     assert b.N_TRAIN + b.N_VAL <= 50000   # gerçek veri sınırı; smoke sentetik veriyle bunu yakalayamaz
+
+
+def test_region_mask_blocks_other_half():
+    from src.diffusion.model_xattn import CrossAttentionBlock, set_layout
+    blk = CrossAttentionBlock(16, 8, n_heads=2)
+    set_layout(blk, [(0.0, 0.5), (0.5, 1.0)])
+    m = blk.region_mask(2, 4, torch.device("cpu"))[0, 0]   # (8 piksel, 2 token)
+    cols = torch.arange(8) % 4
+    assert (m[cols < 2] == torch.tensor([True, False])).all() and (m[cols >= 2] == torch.tensor([False, True])).all()
+    out = blk(torch.randn(1, 16, 2, 4), torch.randn(1, 2, 8))
+    assert out.shape == (1, 16, 2, 4)

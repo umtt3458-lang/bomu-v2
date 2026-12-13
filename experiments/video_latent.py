@@ -45,6 +45,7 @@ def parse_args(argv=None):
     ap.add_argument("--topic-cond", type=int, default=0, help=">0: en sık N konuya göre koşullu eğitim (UFO Topic), 0=koşulsuz")
     ap.add_argument("--topic-min", type=int, default=50)
     ap.add_argument("--cfg", type=float, default=3.0)
+    ap.add_argument("--dynamic-only", action="store_true", help="yalnızca VideoUFO Dynamic Degree=1 (hareketli) kliplerle eğit; --topic-cond gerekir")
     ap.add_argument("--csv", default="https://huggingface.co/datasets/WenhaoWang/VideoUFO/resolve/main/VideoUFO.csv")
     ap.add_argument("--smoke", action="store_true")
     return ap.parse_args(argv)
@@ -121,9 +122,16 @@ def main(argv=None):
         if K == 0:
             raise SystemExit("hiç konu seçilemedi (topic-min çok yüksek ya da eşleşme yok)")
         cls_all = torch.tensor([K if c < 0 else c for c in cls], device=dev)   # seçilmeyen konu = koşulsuz sınıf K
+        keep_dyn = None
+        if a.dynamic_only:
+            keep_dyn = torch.tensor([str(tab.get(member_id(n), {}).get("dyn", "0")).strip() in ("1", "1.0", "True", "true")
+                                     for n in names[:len(train)]], device=dev)
+            print(f"hareketli klip: {int(keep_dyn.sum())}/{len(keep_dyn)}", flush=True)
         (out / "topics.json").write_text(json.dumps(topics, ensure_ascii=False), encoding="utf-8")
         print(f"konu koşullu: {K} konu {topics[:10]}, etiketli klip {int((cls_all < K).sum())}/{len(cls_all)}", flush=True)
     z_all = encode_all(ae, train, mu, sd, dev)
+    if K and keep_dyn is not None and int(keep_dyn.sum()) > 100:   # hareketsiz klipler atılır
+        z_all, cls_all = z_all[keep_dyn], cls_all[keep_dyn]
     del train   # uint8 klipler (128px'te ~8 GB) GPU'da kalmasın; eğitim yalnızca gizli kodları kullanır
     if dev.type == "cuda":
         torch.cuda.empty_cache()

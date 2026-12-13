@@ -27,6 +27,6 @@ def test_load_names_and_csv(tmp_path):
     (tmp_path / "b" / "ufo_1.json").write_text(json.dumps(["VideoUFO/v.2.mp4"]))
     assert L.load_names(tmp_path) == ["VideoUFO/v.0.mp4", "VideoUFO/v.1.mp4", "VideoUFO/v.2.mp4"]
     csv = tmp_path / "t.csv"
-    csv.write_text("ID,Topic,Other\nv.0,dog,x\nv.1,tree,y\nzz,cat,w\n")
+    csv.write_text("ID,Topic,Dynamic Degree\nv.0,dog,1\nv.1,tree,0\nzz,cat,1\n")
     tab = L.topic_table_from_csv(str(csv), ["v.0", "v.1", "v.2"])
-    assert tab == {"v.0": {"topic": "dog"}, "v.1": {"topic": "tree"}}
+    assert tab == {"v.0": {"topic": "dog", "dyn": "1"}, "v.1": {"topic": "tree", "dyn": "0"}}

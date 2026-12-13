@@ -18,6 +18,15 @@ class CrossAttentionBlock(nn.Module):
         self.n_heads = n_heads
         self.use_sdpa = use_sdpa
         self.ch = ch
+        self.layout = None   # None: her piksel her token'a bakar; [(x0,x1),...]: i. token yalnızca x0<=x<x1 sütunlarına bakar (bölge maskeli dikkat)
+
+    def region_mask(self, H, W, device):
+        """(1,1,H*W,N) bool: piksel i, token j'nin bölgesinde mi. Hiçbir bölgede olmayan piksel tüm token'lara bakar."""
+        cols = (torch.arange(W, device=device) + 0.5) / W
+        m = torch.stack([(cols >= x0) & (cols < x1) for x0, x1 in self.layout])        # (N, W)
+        m = m[:, None, :].expand(-1, H, -1).reshape(len(self.layout), H * W).t()        # (H*W, N)
+        m = m | ~m.any(dim=1, keepdim=True)
+        return m[None, None]
 
     def forward(self, x, tokens):
         # x: (B, C, H, W), tokens: (B, N, tok_dim)
@@ -38,11 +47,14 @@ class CrossAttentionBlock(nn.Module):
         k = k.reshape(B, -1, self.n_heads, head_dim).permute(0, 2, 1, 3)     # (B, heads, N, head_dim)
         v = v.reshape(B, -1, self.n_heads, head_dim).permute(0, 2, 1, 3)     # (B, heads, N, head_dim)
 
+        mask = self.region_mask(H, W, x.device) if self.layout is not None else None
         if self.use_sdpa:
-            out = F.scaled_dot_product_attention(q, k, v)
+            out = F.scaled_dot_product_attention(q, k, v, attn_mask=mask)
         else:
             scale = math.sqrt(head_dim)
             attn = torch.matmul(q, k.transpose(-1, -2)) / scale
+            if mask is not None:
+                attn = attn.masked_fill(~mask, float("-inf"))
             attn = F.softmax(attn, dim=-1)
             out = torch.matmul(attn, v)
             
@@ -219,3 +231,10 @@ def token_dropout(tokens, p=0.1):
 def count_params(model):
     """Modelin eğitilebilir parametre sayısını döndürür."""
     return sum(p.numel() for p in model.parameters() if p.requires_grad)
+
+
+def set_layout(model, layout):
+    """Modeldeki tüm CrossAttentionBlock'lara bölge yerleşimini ata (None = maskesiz)."""
+    for m in model.modules():
+        if isinstance(m, CrossAttentionBlock):
+            m.layout = layout
