@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/kaggle/working/job/experiments/video_latent.py", line 212, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/kaggle/working/job/experiments/video_latent.py", line 119, in main
+    tab = topic_table_from_csv(a.csv, {member_id(n) for n in names})
+  File "/kaggle/working/job/src/video/labels.py", line 60, in topic_table_from_csv
+    for row in reader:
+               ^^^^^^
+  File "/usr/lib/python3.13/csv.py", line 178, in __next__
+    row = next(self.reader)
+ValueError: I/O operation on closed file.

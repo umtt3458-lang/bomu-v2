@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":83.57929278,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":83.579807478,"data":"  File \"/kaggle/working/job/experiments/video_latent.py\", line 212, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":83.57985746599999,"data":"    sys.exit(main())\n"}
+,{"stream_name":"stdout","time":83.579862672,"data":"             ~~~~^^\n"}
+,{"stream_name":"stdout","time":83.579874452,"data":"  File \"/kaggle/working/job/experiments/video_latent.py\", line 119, in main\n"}
+,{"stream_name":"stdout","time":83.579878519,"data":"    tab = topic_table_from_csv(a.csv, {member_id(n) for n in names})\n"}
+,{"stream_name":"stdout","time":83.579882128,"data":"  File \"/kaggle/working/job/src/video/labels.py\", line 60, in topic_table_from_csv\n"}
+,{"stream_name":"stdout","time":83.57988652,"data":"    for row in reader:\n"}
+,{"stream_name":"stdout","time":83.579890625,"data":"               ^^^^^^\n"}
+,{"stream_name":"stdout","time":83.579894857,"data":"  File \"/usr/lib/python3.13/csv.py\", line 178, in __next__\n"}
+,{"stream_name":"stdout","time":83.579899356,"data":"    row = next(self.reader)\n"}
+,{"stream_name":"stdout","time":83.57990327,"data":"ValueError: I/O operation on closed file.\n"}
+,{"stream_name":"stderr","time":88.111492725,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":88.111536861,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":88.342296235,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":88.342321627,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":89.087446522,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":89.966815076,"data":"[NbConvertApp] Writing 441657 bytes to __results__.html\n"}
+]
