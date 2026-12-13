@@ -524,12 +524,13 @@
   },
   {
    "request": "RUN_VIDEO_LATENT_X2.json",
-   "status": "running",
+   "status": "failed",
    "after": [
     "RUN_VIDEO_AE_X2.json",
     "RUN_UFO_X.json"
    ],
-   "account": 2
+   "account": 2,
+   "note": "CSV akis hatasi, B ile degisti"
   },
   {
    "request": "RUN_BINDING5.json",
@@ -545,6 +546,32 @@
     "RUN_UFO_C.json"
    ],
    "account": 2
+  },
+  {
+   "request": "RUN_VIDEO_LATENT_T64B.json",
+   "status": "pending",
+   "after": [
+    "RUN_VIDEO_AE_T64.json",
+    "RUN_UFO_B.json",
+    "RUN_UFO_C.json"
+   ]
+  },
+  {
+   "request": "RUN_VIDEO_LATENT_X3.json",
+   "status": "pending",
+   "after": [
+    "RUN_VIDEO_AE_X2.json",
+    "RUN_UFO_X.json"
+   ]
+  },
+  {
+   "request": "RUN_VIDEO_LATENT_D64B.json",
+   "status": "pending",
+   "after": [
+    "RUN_VIDEO_AE_T64.json",
+    "RUN_UFO_B.json",
+    "RUN_UFO_C.json"
+   ]
   }
  ],
  "accounts": [
