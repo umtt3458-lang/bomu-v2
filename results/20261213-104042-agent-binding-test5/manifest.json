@@ -1,0 +1,36 @@
+{
+ "commit": "82c533096d3b",
+ "request": "RUN_BINDING5.json",
+ "slug": "agent-binding-test5",
+ "script": "experiments/binding_test.py",
+ "args": [
+  "--out",
+  "/kaggle/working/results/binding5",
+  "--train-min",
+  "20",
+  "--n-eval",
+  "1000",
+  "--base",
+  "96"
+ ],
+ "inputs": [],
+ "python": "3.13.16",
+ "started_utc": "2026-12-13T10:40:50Z",
+ "files": {
+  "experiments/binding_test.py": "7adff9d5cb4137f2",
+  "src/diffusion/__init__.py": "e3b0c44298fc1c14",
+  "src/diffusion/fewstep.py": "b4b51876667397b8",
+  "src/diffusion/flow.py": "76b363111fcd9cbc",
+  "src/diffusion/memory.py": "031331ebc8084423",
+  "src/diffusion/model.py": "d9791e61aaf51ce4",
+  "src/diffusion/model_xattn.py": "5db685ed4db80edd",
+  "src/diffusion/quant.py": "64879c959d099130",
+  "src/diffusion/train_utils.py": "1211261c987b763a",
+  "src/understand/__init__.py": "e3b0c44298fc1c14",
+  "src/understand/common.py": "1eb18f4aa3b9605f",
+  "src/understand/features_math.py": "0d1554339e3da8c4",
+  "src/understand/patch_dict.py": "84bb0098400a858d",
+  "src/understand/probe.py": "f56829cccad8012a"
+ },
+ "torch": "2.11.0+cu130"
+}
