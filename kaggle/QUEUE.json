@@ -533,16 +533,18 @@
   },
   {
    "request": "RUN_BINDING5.json",
-   "status": "pending"
+   "status": "running",
+   "account": 4
   },
   {
    "request": "RUN_VIDEO_LATENT_D64.json",
-   "status": "pending",
+   "status": "running",
    "after": [
     "RUN_VIDEO_AE_T64.json",
     "RUN_UFO_B.json",
     "RUN_UFO_C.json"
-   ]
+   ],
+   "account": 2
   }
  ],
  "accounts": [
