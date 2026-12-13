@@ -1,10 +1,10 @@
 {
-  "run_id": "20261213-105027-agent-video-latent-t64b",
-  "kernel": "agent-video-latent-t64b",
+  "run_id": "20261213-102341-agent-video-latent-x2",
+  "kernel": "agent-video-latent-x2",
   "script": "experiments/video_latent.py",
   "gpu": true,
-  "status": "complete",
-  "output_dir": "results/20261213-105027-agent-video-latent-t64b",
-  "note": "",
-  "duration_min": 125.3
+  "status": "timeout",
+  "output_dir": "results/20261213-102341-agent-video-latent-x2",
+  "note": "260 dk üst sınır doldu; Kaggle'da kernel hâlâ çalışıyor olabilir",
+  "duration_min": 260.5
 }
