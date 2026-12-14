@@ -1,10 +1,10 @@
 {
-  "run_id": "20261213-153352-agent-video-latent-c64",
+  "run_id": "20261214-094354-agent-video-latent-c64",
   "kernel": "agent-video-latent-c64",
   "script": "experiments/video_latent.py",
   "gpu": true,
-  "status": "timeout",
-  "output_dir": "results/20261213-153352-agent-video-latent-c64",
-  "note": "270 dk üst sınır doldu; Kaggle'da kernel hâlâ çalışıyor olabilir",
-  "duration_min": 270.2
+  "status": "status_failed",
+  "output_dir": "results/20261214-094354-agent-video-latent-c64",
+  "note": "slug — use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private. | çıktı indirilemedi: com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.",
+  "duration_min": 230.5
 }
